@@ -1,5 +1,5 @@
 # MS3 Deliverable
-## Brainstorming Process: Creation of a second-hand Materials Platform
+## 1. Brainstorming Process: Creation of a second-hand Materials Platform
 
 ### Definition of the Problem: 
 The problem identified is the waste of resources in university communities due to the lack of efficient options to exchange and access academic materials.
@@ -45,7 +45,7 @@ By the end of the session, the participants had generated a number of innovative
 
 <img width="822" alt="Captura de pantalla 2023-08-25 a la(s) 9 55 58 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/4d8ef7de-7fec-42aa-a425-f04845351b3f">
 
-## Decision process
+## 2. Decision process
 
 The decision process for selecting the idea for the semester project, the Unishop marketplace application, involved a structured approach that combined elements of both convergence and divergence strategies. Here's how the process unfolded:
 
@@ -77,11 +77,11 @@ In summary, the decision process involved starting with divergence to generate a
 Also in this step, we defined the following first idea of the application:
 
 The idea that emerged from our structured decision-making process is the Unishop marketplace application—a dynamic platform designed to tackle the pressing issue of resource wastage within university communities by providing an efficient solution for sharing and accessing academic materials. This innovative concept incorporates exclusive authentication through Uniandes email logins, ensuring trust and authenticity within the user community. Key features include a user-friendly interface for publishing and exploring academic materials, a "Favorites" and "Recents" function to streamline material searches, and a detailed posting system complete with descriptions, images, and prices. Additionally, the platform fosters user-to-user communication and material exchange through a contact option, while also offering a comprehensive post and purchase history for easy tracking. User trust and material quality are upheld through a robust system of ratings and comments, and an interactive map of the university community aids in locating materials and users. With integrated chat functionality, Unishop aims to connect stationers with students for swift services and to enhance the overall academic resource-sharing experience.
- # Empathy maps
+## 3. Empathy maps
 <img width="892" alt="Captura de pantalla 2023-08-24 a la(s) 10 23 14 p m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/acd336fc-e8bb-45c3-a5f5-446e2974d4f7">
 <img width="896" alt="Captura de pantalla 2023-08-25 a la(s) 11 36 12 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/49911257-752a-4ec9-9f71-96feea846854">
 <img width="897" alt="Captura de pantalla 2023-08-25 a la(s) 11 39 35 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/8c319cf9-8be0-407f-aa98-cae67dc0518b">
 <img width="902" alt="Captura de pantalla 2023-08-25 a la(s) 11 40 21 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/db168b91-c55e-4ff1-a3d7-ebbf8f112987">
 <img width="898" alt="Captura de pantalla 2023-08-25 a la(s) 11 40 42 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/4e7b2fed-444d-4457-a6f1-99af37aacbac">
-
+## 4. Personas
 
