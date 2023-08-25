@@ -1,7 +1,7 @@
 # MS3 Deliverable
 ## Brainstorming Process: Creation of a second-hand Materials Platform
 
-## Definition of the Problem: 
+### Definition of the Problem: 
 The problem identified is the waste of resources in university communities due to the lack of efficient options to exchange and access academic materials.
 
 ### Establishment of Conditions: 
