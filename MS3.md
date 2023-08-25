@@ -83,5 +83,7 @@ The idea that emerged from our structured decision-making process is the Unishop
 <img width="897" alt="Captura de pantalla 2023-08-25 a la(s) 11 39 35 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/8c319cf9-8be0-407f-aa98-cae67dc0518b">
 <img width="902" alt="Captura de pantalla 2023-08-25 a la(s) 11 40 21 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/db168b91-c55e-4ff1-a3d7-ebbf8f112987">
 <img width="898" alt="Captura de pantalla 2023-08-25 a la(s) 11 40 42 a m" src="https://github.com/ISIS-3510/ISIS-3510-SWIFT/assets/78043167/4e7b2fed-444d-4457-a6f1-99af37aacbac">
+
 ## 4. Personas
+![Persona of a Stationery Store v3 drawio](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/ad56b389-827c-4078-a11a-7d3fbfc6fb51)
 
