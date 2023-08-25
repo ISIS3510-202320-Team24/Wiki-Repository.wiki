@@ -86,4 +86,6 @@ The idea that emerged from our structured decision-making process is the Unishop
 
 ## 4. Personas
 ![Persona of a Stationery Store v3 drawio](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/ad56b389-827c-4078-a11a-7d3fbfc6fb51)
+![Persona1EditableFinalizado drawio (3)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/cf9deddd-615b-4130-8666-26ad06a7a2c0)
+![Persona2EditableFinalizado drawio (4)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/78856cdd-b0e2-46c0-a56c-7f0920f9bc6c)
 
