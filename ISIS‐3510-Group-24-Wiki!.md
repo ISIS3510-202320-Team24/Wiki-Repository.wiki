@@ -1,5 +1,3 @@
-# ISIS-3510 Group 24 Wiki!
-
 * Alejandro González Díez - 201821205
 * Esteban Rico - 201921156
 * María José Cely - 202011803
