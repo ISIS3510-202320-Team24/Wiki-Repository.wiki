@@ -9,9 +9,9 @@
 
 ## Sprint 1
 
-### [MS2 Deliverable](https://github.com/ISIS-3510/ISIS-3510-SWIFT/wiki/MS2#:~:text=Home-,MS2,-Add%20a%20custom)
+### [MS2 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/MS2)
 
-### [MS3 Deliverable](https://github.com/ISIS-3510/ISIS-3510-SWIFT/wiki/MS3)
+### [MS3 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/MS3)
 
 ## Sprint 2
 
