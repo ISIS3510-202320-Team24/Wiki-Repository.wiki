@@ -89,3 +89,33 @@ The idea that emerged from our structured decision-making process is the Unishop
 ![Persona1EditableFinalizado drawio (3)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/cf9deddd-615b-4130-8666-26ad06a7a2c0)
 ![Persona2EditableFinalizado drawio (4)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/78856cdd-b0e2-46c0-a56c-7f0920f9bc6c)
 
+## 5. Solution
+
+The proposal focuses on developing a mobile application that effectively addresses the issue of resource wastage in university communities while also promoting recycling and the reuse of resources that students often save in case others might need them someday. This application will be designed with an intuitive interface and specific features to tackle the various dimensions of the problem and the newly identified issues.
+
+Solution Features:
+
+Exclusive Access: The application will require authentication with university credentials to ensure that only community members have access, creating a secure and reliable environment.
+
+Publication and Exploration of Materials: Users can choose between "Publish" or "Explore" materials. When publishing, they will fill out a form with material details, images, and price. The exploration feature allows students to efficiently search and filter materials they need.
+
+Visibility of Recent and Favorite Materials: A "Recently Added" section will display the newest materials, and the "Favorites" option will enable users to bookmark materials of interest for quick access in the future.
+
+Seller-Buyer Connection: Each publication will include an option to contact the seller through the application, ensuring secure transactions and efficient negotiations.
+
+Complete User Profile: Each user will have a profile displaying their publications, purchase history, ratings, and comments from other users, promoting transparency and reliability in transactions.
+
+Additional Features: The application will provide a campus map indicating the location of potential sellers and buyers, facilitating deliveries. Additionally, a chat system will allow users to communicate instantly to coordinate transactions and details.
+
+Solution Approach:
+
+The application comprehensively addresses resource wastage by creating a virtual environment where students can exchange and acquire academic materials. This approach reduces the need to buy new resources, subsequently decreasing excessive consumption and material wastage. Previously discarded resources find a new purpose by being utilized by other students, fostering sustainability.
+
+Regarding recycling, the application goes beyond simple reuse by enabling students to offer used materials they no longer need. This contributes to reducing the demand for new resources and decreasing the quantity of discarded materials, resulting in a positive environmental impact. Users can post materials in good condition that they no longer use, offering others the opportunity to acquire them instead of purchasing new ones.
+
+Concerning the trend of students saving resources for future use, the application promotes this culture by allowing users to sell materials they possess and are willing to share. For instance, law students could offer legal books they no longer use, while design students could provide tools useful for later courses. This fosters collaboration and solidarity among students through resource sharing, which is essential in an academic setting.
+
+The application not only resolves the issue of resource wastage but also tackles recycling and the culture of resource sharing among students. By creating a virtual bridge between those with unused resources and those in need, the application encourages collaboration, sustainability, and reuse within the university community, generating a positive impact on both the academic environment and the ecosystem.
+
+
+
