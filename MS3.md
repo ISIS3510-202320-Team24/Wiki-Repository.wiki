@@ -93,7 +93,7 @@ The idea that emerged from our structured decision-making process is the Unishop
 
 The proposal focuses on developing a mobile application that effectively addresses the issue of resource wastage in university communities while also promoting recycling and the reuse of resources that students often save in case others might need them someday. This application will be designed with an intuitive interface and specific features to tackle the various dimensions of the problem and the newly identified issues.
 
-Solution Features:
+### Solution Features:
 
 Exclusive Access: The application will require authentication with university credentials to ensure that only community members have access, creating a secure and reliable environment.
 
@@ -107,7 +107,7 @@ Complete User Profile: Each user will have a profile displaying their publicatio
 
 Additional Features: The application will provide a campus map indicating the location of potential sellers and buyers, facilitating deliveries. Additionally, a chat system will allow users to communicate instantly to coordinate transactions and details.
 
-Solution Approach:
+### Solution Approach:
 
 The application comprehensively addresses resource wastage by creating a virtual environment where students can exchange and acquire academic materials. This approach reduces the need to buy new resources, subsequently decreasing excessive consumption and material wastage. Previously discarded resources find a new purpose by being utilized by other students, fostering sustainability.
 
