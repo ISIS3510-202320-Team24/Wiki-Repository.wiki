@@ -9,6 +9,9 @@ The proposal focuses on developing a mobile application that effectively address
 ## Extra Persona
 
 ## PAS Diagrams
+-- | -- | -- | --
+1 |hola| dos | 6
+
 
 
 ## Context Canvas
