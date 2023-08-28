@@ -16,27 +16,27 @@ The proposal focuses on developing a mobile application that effectively address
 
 ### Type 1
 
-* 1
+* How often does our mobile application experience crashes or slowdowns, particularly during peak university course registration periods?
 
 ### Type 2
 
-* 1
-* 2
-* 3
-* 4
+* What sections of the app do users most frequently visit when looking for course materials?
+* Is the search functionality intuitive and efficient for users trying to find specific academic resources?
+* Are there any barriers or points of confusion when users attempt to list their own materials for reuse?
+* How do users rate their overall experience in terms of ease of finding, listing, and transacting for academic resources?
 
 ### Type 3
 
-* 1
-* 2
-* 3
+* What features or filters could be added to further refine searches for course-specific materials?
+* How would a review or rating system for sellers affect trust and transaction reliability in the community?
+* Should there be a feature to facilitate the physical exchange of resources, such as safe meetup points or delivery partnerships?
 
 ### Type 4
 
-* 1
+* What insights or patterns can be derived from user behavior data that might be valuable to universities or third-party educational service providers?
 
 ### Type 5
 
-* 1
+* Considering the user feedback on search efficiency and app telemetry data, how can we optimize the app's performance during peak periods to improve both technical performance and user experience?
 
 ## VD Map
