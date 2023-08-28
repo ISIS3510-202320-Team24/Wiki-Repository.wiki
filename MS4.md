@@ -10,6 +10,7 @@ The proposal focuses on developing a mobile application that effectively address
 
 ## PAS Diagrams
 
+
 ## Context Canvas
 
 ## Business Questions
