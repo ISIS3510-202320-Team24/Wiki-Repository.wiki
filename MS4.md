@@ -1,4 +1,4 @@
-#1. Descriptions
+# 1. Descriptions
 ### Problem: 
 In university settings, academic resources, such as course materials, are wasted due to single-use purchases. Upon completion of courses, these materials are often stored, forgotten, or discarded. The difficulty of finding these resources, the cost of acquiring them new, and the lack of reliable options for reusing them all contribute to this problem. Current Marketplaces do not solve the search for specific course materials, and alternatives, such as social media groups, lack organization and reliability.
 ### Solution:
