@@ -9,7 +9,7 @@ The proposal focuses on developing a mobile application that effectively address
 ## Extra Persona
 
 ## PAS Diagrams
- | What | How | Why | Who
+Problem | Alternatives | Solution | Why | Who
 -- | -- | -- | -- | --
 1 | The users are looking for a place to parking for more than 10 minutes. | They look to be stressed, because They have to be on time to class, and the parking is almost full. | The parking is packed, a lot of people are trying to parking, and there is not information about the available spaces. | Man of around 20 years, student of Universidad de los Andes, He is in his car and look to be tire and upset. 
 2 | The users are in queue for a lot of time to getting into the parking. | They look to be in a hurry because They are late to their dues. | There is a large queue to getting into the parking. It is rush hour. Pepole are tired and grumpy. | Man of around 20 years, student of Universidad de los Andes, He is in his car and look to be tire and upset. 
