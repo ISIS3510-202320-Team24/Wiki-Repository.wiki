@@ -12,6 +12,7 @@ The proposal focuses on developing a mobile application that effectively address
 Number | Problem | Alternatives | Solution 
 -- | -- | -- | -- 
 1 | The lack of recycling is an evident problem in the university communities, especially regarding the essential academic materials required for the different courses. Common practice involves purchasing these materials for specific classes, only to have them set aside, forgotten, or discarded once the course concludes.|Leaving academic materials, such as textbooks, notes and other resources, at a point on campus. The problem with this is that it is not known where they were left or it is not even known that this exists.| Create an app where students can post and search academic materials, such as textbooks, notes, presentations, and other course-related resources.
+2 | Course materials are often forgotten or discarded after completion, leading to unnecessary waste.| Incorporate a reminder and recommendation system for users to share materials after completing a course.| Design the mobile app to send reminders to users about sharing their course materials once a course is completed, and offer incentives or recommendations for doing so.
 
 
 
