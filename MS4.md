@@ -18,6 +18,7 @@ Number | Problem | Alternatives | Solution
 5 | Acquiring new course materials is costly, leading to financial burden on students. | Exchange materials with friends, but this limits the possibilities very much.| Create a bartering feature that enables students to trade their unneeded course materials with others, reducing the financial burden associated with buying new resources.
 6 | Existing marketplaces and platforms fail to cater specifically to university course materials.| A Facebook group like clasificados uniandes but focused only on university materials and not other products, but it would not be as organized. | Develop a mobile app that focuses solely on academic resource exchange, providing an organized environment for students to share and access course materials.
 7 | Do not know the actual condition of the materials until you see them in person. | Send photos by direct message. | Incorporate in a mobile application the possibility of uploading photographs of the materials plus all the necessary descriptions to know the real state of the materials.
+8 | Lack of incentives for sharing and contributing to the platform.| Motivate students through recycling and environmental care campaigns. | Develop a points or rewards system within the mobile app where users earn points for sharing, contributing valuable content, and engaging with the community, which can be redeemed for tangible benefits. 
 
 
 
