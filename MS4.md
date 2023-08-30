@@ -7,6 +7,7 @@ In university settings, academic resources, such as course materials, are wasted
 The proposal focuses on developing a mobile application that effectively addresses the issue of resource wastage in university communities while also promoting recycling and the reuse of resources that students often save in case others might need them someday. This application will be designed with an intuitive interface and specific features to tackle the various dimensions of the problem and the newly identified issues.
 
 ## Extra Persona
+![AnalyticPersona](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/c17c5da1-0a24-499e-8bc4-b7bb00621fbe)
 
 ## PAS Diagrams
 Number | Problem | Alternatives | Solution 
