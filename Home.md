@@ -15,6 +15,8 @@
 
 ### [MS4 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/MS4)
 
+### [Apps Reports Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Apps Reports)
+
 ## Sprint 2
 
 ## Sprint 3
