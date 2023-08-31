@@ -8,9 +8,9 @@ Firefox for iOS is the leading open source web browser developed by Mozilla 
 
 Safe Browsing: Firefox for iOS prioritizes user privacy and security with features like Advanced Tracking Protection, which blocks tracking cookies and prevents advertisers from monitoring users' online behavior. Sync: Users can sync their browsing history, bookmarks, passwords, and open tabs across devices, ensuring a consistent experience whether they're using a computer or an iOS device.
 Tab Management –  The browser offers easy-to-use tab management that allows users to organize open tabs, quickly switch between tabs, and access tab reports for better navigation. Extensions: Firefox supports several extensions that users can install to enhance the browsing experience and add functionality to the browser.
-Personalization: Users can customize their browsers with different themes and backgrounds, providing a personalized and visually appealing environment. 
+Personalization: Users can customize their browsers with different themes and backgrounds, providing a personalized and visually appealing environment.
 
-### Revenue model:
+### Revenue model:
 
 Mozilla, the organization behind Firefox, operates on a unique revenue model. Although Firefox for iOS is available for free, a significant portion of Mozilla's revenue comes from partnerships and agreements with search engines. Firefox's default search engine (set to Google in many regions) generates a significant portion of Mozilla's revenue from searches made through the browser.
 
