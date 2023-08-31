@@ -8,7 +8,7 @@
 * **Description: The "Collections" feature is present on the Firefox mobile app's home page. It allows users to create groups of tabs that they want to revisit or keep organized. Users can add, name, and access these collections right from their homepage**
 
 2. 2
-**Description: **
+* **Description: **
 
 ### BQ - Type 4 or 5
 * 1
