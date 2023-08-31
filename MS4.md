@@ -53,3 +53,5 @@ Number | Problem | Alternatives | Solution
 * Considering the user feedback on search efficiency and app telemetry data, how can we optimize the app's performance during peak periods to improve both technical performance and user experience?
 
 ## VD Map
+![Type 1 Technical Performance and Stability](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/3177aa9e-b82d-4941-91fb-6f5146a7f09b)
+
