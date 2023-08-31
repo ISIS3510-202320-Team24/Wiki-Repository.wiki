@@ -4,10 +4,10 @@
 ## 3. Business Questions
 
 ### BQ - Type 2
-* How do users interact with the "Collections" feature on Firefox mobile, and is the feature effectively enhancing their browsing experience?
-**Description: The "Collections" feature is present on the Firefox mobile app's home page. It allows users to create groups of tabs that they want to revisit or keep organized. Users can add, name, and access these collections right from their homepage**
+1. How do users interact with the "Collections" feature on Firefox mobile, and is the feature effectively enhancing their browsing experience?
+* **Description: The "Collections" feature is present on the Firefox mobile app's home page. It allows users to create groups of tabs that they want to revisit or keep organized. Users can add, name, and access these collections right from their homepage**
 
-* 2
+2. 2
 **Description: **
 
 ### BQ - Type 4 or 5
