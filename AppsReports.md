@@ -34,7 +34,7 @@ What's particularly exciting about Firefox for iOS is its commitment to open sou
 
 ## 3. Business Questions
 
-### Business Questions Type 2
+### Business Questions Type 2 (Direct user experience improvement)
 1. How do users interact with the "Collections" feature on Firefox mobile, and is the feature effectively enhancing their browsing experience?
 
 * **Possible Data Source:** Frequency and patterns of "Collections" feature usage, analyzing which websites appear the most on these "Collections", combined with user surveys or feedback forms specifically about this feature.
@@ -49,7 +49,7 @@ What's particularly exciting about Firefox for iOS is its commitment to open sou
 
 * **Displayed on Mobile App:** "Private Browsing" mode can be activated via the tab switcher. When in this mode, the app explicitly mentions that private browsing is on and a small "mask" icon is also displayed to indicate the private mode.
 
-### Business Question Type 4/5
+### Business Question Type 4/5 (Hybrid questions or Benefits from data)
 
 1. How can the browsing data and patterns (excluding personal and sensitive information) be used to offer enhanced features, recommendations, or partnerships for Firefox users?
 
