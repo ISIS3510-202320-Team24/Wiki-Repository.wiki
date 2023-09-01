@@ -16,7 +16,7 @@ Tab Management –  The browser offers easy-to-use tab management that allow
 
 Personalization: Users can customize their browsers with different themes and backgrounds, providing a personalized and visually appealing environment. 
 
-### Revenue model:
+### Revenue model:
 
 Mozilla, the organization behind Firefox, operates on a unique revenue model. Although Firefox for iOS is available for free, a significant portion of Mozilla's revenue comes from partnerships and agreements with search engines. Firefox's default search engine (set to Google in many regions) generates a significant portion of Mozilla's revenue from searches made through the browser.
 
