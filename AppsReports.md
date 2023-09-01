@@ -31,6 +31,48 @@ What's particularly exciting about Firefox for iOS is its commitment to open sou
 
 
 ## 2. Repository Description
+### Description:
+The repository hosts the codebase for the Mozilla Firefox web browser designed specifically for iOS devices. It is a significant open-source project that provides iOS users with access to the Firefox ecosystem. 
+
+### Languages Used:
+
+Swift is the primary programming language, constituting 76.7% of the codebase.
+C, JavaScript, HTML, Python, Shell, and other languages contribute to the remaining portions of the code.
+Branches:
+
+The repository boasts an extensive branch structure with 97 branches. These branches include "release/vxxx.xx," where "xxx.xx" corresponds to different versions of the app.
+Other branches, such as "main," "116.3," and various feature-specific branches, are also present.
+
+### Commits:
+
+Over the course of development, the project has accumulated a substantial 11,678 commits.
+
+### Releases:
+
+To cater to different versions of the Firefox app for iOS, there are 108 releases in the repository, each associated with a specific version.
+
+### Contributors:
+
+A vibrant community of 281 contributors actively participates in enhancing and maintaining this project.
+Issues and Pull Requests:
+
+The repository currently has 1039 open issues, demonstrating ongoing development and community engagement.
+Additionally, there are 15 open pull requests, indicating a collaborative effort to enhance the app.
+
+### Activity:
+
+The repository enjoys significant attention from the GitHub community, with 11.6k stars, 513 watchers, and 2.8k forks.
+
+### Code of Conduct:
+
+To foster a respectful and inclusive community, the repository maintains a code of conduct.
+
+### Additional Information:
+
+Excluding merges, the "main" branch has seen contributions from 13 authors, with 16 commits, while all branches have received a total of 24 commits.
+The "main" branch has seen significant changes, with 154 files modified, 1,326 lines added, and 1,031 lines deleted.
+Impressively, the repository houses over 1 million lines of code, attesting to the complexity and feature-rich nature of the Firefox browser for iOS.
+In summary, the Mozilla Firefox for iOS repository is a vibrant open-source project with a diverse group of contributors. It actively develops and maintains the Firefox web browser for iOS, with a substantial codebase and a strong community of users and developers. This repository serves as a testament to the commitment of the Mozilla organization to providing a Firefox browsing experience on the iOS platform.
 
 ## 3. Business Questions
 
