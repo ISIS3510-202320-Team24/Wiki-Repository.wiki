@@ -31,17 +31,35 @@ What's particularly exciting about Firefox for iOS is its commitment to open sou
 
 
 ## 2. Repository Description
+
 ## 3. Business Questions
 
-### BQ - Type 2
+### Business Questions Type 2
 1. How do users interact with the "Collections" feature on Firefox mobile, and is the feature effectively enhancing their browsing experience?
-* **Description: The "Collections" feature is present on the Firefox mobile app's home page. It allows users to create groups of tabs that they want to revisit or keep organized. Users can add, name, and access these collections right from their homepage**
 
-2. 2
-* **Description: **
+* **Possible Data Source:** Frequency and patterns of "Collections" feature usage, analyzing which websites appear the most on these "Collections", combined with user surveys or feedback forms specifically about this feature.
 
-### BQ - Type 4 or 5
-* 1
+* **Displayed on Mobile App:** The "Collections" feature is present on the Firefox mobile app's home page. It allows users to create groups of tabs that they want to revisit or keep organized. Users can add, name, and easily access these collections when need it.
+
+***
+
+2. Are users taking advantage of the "Private Browsing" mode, and are there specific times or reasons they activate it more frequently?
+
+* **Possible Data Source:** Since Mozilla can't track queries, browsing history, cache, cookies, passwords, etc. when the "Private Browsing" mode is on, the main Data source could be related to "Private Browsing" mode activation and deactivation times, combined with occasional in-app feedback prompts asking users their reasons for using this mode (if they opt to share).
+
+* **Displayed on Mobile App:** "Private Browsing" mode can be activated via the tab switcher. When in this mode, the app explicitly mentions that private browsing is on and a small "mask" icon is also displayed to indicate the private mode.
+
+### Business Question Type 4/5
+
+1. How can the browsing data and patterns (excluding personal and sensitive information) be used to offer enhanced features, recommendations, or partnerships for Firefox users?
+
+* **Possible Data Source:** Anonymized user browsing data, search queries, and the frequency of visiting specific types of websites. By analyzing this data, companies can derive meaningful insights into user behavior, preferences, and trends.
+
+* **Business/ App Benefits:** 
+	* By understanding general browsing patterns, Firefox can offer users personalized article recommendations 
+	* Data-driven insights can help Mozilla decide which features to prioritize in updates based on actual usage patterns
+	* Recognizing which domains or types of content are frequently visited can guide Mozilla in potential partnerships, eg. if users frequently visit educational sites, a partnership with an e-learning platform could be beneficial
+	* Show specific ads based on queries and browsing patterns
 
 # ANDROID 
 ## 1. App Description
