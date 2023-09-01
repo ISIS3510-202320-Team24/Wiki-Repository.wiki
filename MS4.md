@@ -21,7 +21,7 @@ Number | Problem | Alternatives | Solution
 7 | Do not know the actual condition of the materials until you see them in person. | Send photos by direct message. | Incorporate in a mobile application the possibility of uploading photographs of the materials plus all the necessary descriptions to know the real state of the materials.
 8 | Lack of incentives for sharing and contributing to the platform.| Motivate students through recycling and environmental care campaigns. | Develop a points or rewards system within the mobile app where users earn points for sharing, contributing valuable content, and engaging with the community, which can be redeemed for tangible benefits. 
 9 |Students may perceive the sale of academic materials as a complex and bureaucratic task, which reduces their willingness to participate in reuse.|Put it on social networks, but since it's not exactly for this purpose, his post gets lost inside the other messages or publications|Designing the app what it would do is that he does not have to make too much effort in the sale and that he has a greater possibility of selling his materials
-
+10 | Counterfeit or unauthorized reproduction of academic materials can potentially infiltrate the marketplace, leading to quality issues and violations of copyright laws. | Students might look for holograms, barcodes, or other identifying features on physical books to ascertain authenticity. | Implement a system within the app where sellers need to provide proof of authenticity, such as a purchase receipt or unique identifier associated with legitimate academic resources and give them a Guaranteed Authenticity Badge.
 
 ## Context Canvas
 
