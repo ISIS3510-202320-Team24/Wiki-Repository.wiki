@@ -26,7 +26,7 @@ Number | Problem | Alternatives | Solution
 12 | There is a possibility to be scammed when buying a second-hand academic resource. | Buy in person the unused resources at a stationery store in order to avoid a scam | Offer an app which is a marketplace with the possibility to verify and check the profile of a seller in order to see if it is reliable. 
 
 ## Context Canvas
-In case the image is hard to read, download it or open it in a new tab.
+In case the image is hard to read, download it or open it in a new tab, and then apply zoom in.
 ![Context Canvas](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/df791ce2-61bf-44a2-beb0-c441615a85c1)
 
 ## Business Questions
