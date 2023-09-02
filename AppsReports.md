@@ -103,7 +103,7 @@ In summary, the Mozilla Firefox for iOS repository is a vibrant open-source proj
 	* Recognizing which domains or types of content are frequently visited can guide Mozilla in potential partnerships, eg. if users frequently visit educational sites, a partnership with an e-learning platform could be beneficial
 	* Show specific ads based on queries and browsing patterns
 
-# ANDROID 
+# Flutter
 ## 1. App Description
 
 
