@@ -27,6 +27,8 @@ Number | Problem | Alternatives | Solution
 
 ## Context Canvas
 
+![Context Canvas](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/df791ce2-61bf-44a2-beb0-c441615a85c1)
+
 ## Business Questions
 
 ### Type 1
