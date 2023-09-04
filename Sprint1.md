@@ -22,23 +22,35 @@ The proposal focuses on developing a mobile application that effectively address
 
 ## 11. Quality Scenarios
 
-### 1.
+### 1. 
 
-### 1.
+Scenario Name | NAME
+Quality Attributes | QA
+App Status and Context | ASC
+Changes in the Context | CC
+System Reaction | SR
 
-### 1.
+### 2.
 
-### 1.
+### 3.
 
-### 1.
+### 4.
 
-### 1.
+### 5.
 
-### 1.
+### 6.
 
-### 1.
+### 7.
 
-### 1.
+### 8.
+
+### 9.
+
+### 10.
+
+### 11.
+
+### 12.
 
 ## 12. Viva Voce
 ## 13. Viva Voce
