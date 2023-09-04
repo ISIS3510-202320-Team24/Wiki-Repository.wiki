@@ -151,23 +151,23 @@ The proposal focuses on developing a mobile application that effectively address
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Secure Payment Transaction</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Security, Usability</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>A student decides to purchase a course material listed by another student.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The student enters payment details to finalize the purchase.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app uses an end-to-end encryption third party for the transaction, ensuring security.</td>
   </tr>
 </table>
 
