@@ -19,6 +19,26 @@ The proposal focuses on developing a mobile application that effectively address
 ## 8. VD Map
 ## 9. Viva Voce
 ## 10. Functional Scenarios
+
 ## 11. Quality Scenarios
+
+### 1.
+
+### 1.
+
+### 1.
+
+### 1.
+
+### 1.
+
+### 1.
+
+### 1.
+
+### 1.
+
+### 1.
+
 ## 12. Viva Voce
 ## 13. Viva Voce
