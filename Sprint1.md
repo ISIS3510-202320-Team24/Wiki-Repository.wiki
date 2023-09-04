@@ -76,23 +76,23 @@ The proposal focuses on developing a mobile application that effectively address
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Screen Reader Accessibility</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Accessibility, Usability</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>The application is being used by a visually impaired student relying on a screen reader.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The student navigates through the app to find a specific course material.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>All elements in the app are tagged appropriately, enabling the screen reader to provide accurate audio feedback, allowing the visually impaired student to use the app effectively.</td>
   </tr>
 </table>
 
@@ -101,23 +101,23 @@ The proposal focuses on developing a mobile application that effectively address
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Uploading Large Course Material Files</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Performance, GUI Responsiveness</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>A student is trying to upload high-resolution scanned notes (large file size) to help others.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The student selects the large file and initiates the upload.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app displays a progress bar indicating the upload status and ensures other functionalities remain responsive during the upload process.</td>
   </tr>
 </table>
 
