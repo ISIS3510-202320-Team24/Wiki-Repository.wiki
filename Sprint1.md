@@ -11,15 +11,14 @@ The proposal focuses on developing a mobile application that effectively address
 
 ### Value proposal: 
 
-## 3.
-## 4.
-## 5.
-## 6.
+## 3. Context Canvas
+## 4. Personas
+## 5. Empathy Maps
+## 6. Viva Voce
 ## 7. Business Questions
-## 8.
-## 9.
-## 10.
+## 8. VD Map
+## 9. Viva Voce
+## 10. Functional Scenarios
 ## 11. Quality Scenarios
-## 12.
-## 13.
-## 14.
+## 12. Viva Voce
+## 13. Viva Voce
