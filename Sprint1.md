@@ -63,7 +63,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td>A student searches for a specific course material amidst the high traffic.</td>
+    <td>A student searches for a specific course material during the high traffic.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
@@ -167,7 +167,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td>The app uses an end-to-end encryption third party for the transaction, ensuring security.</td>
+    <td>The app uses an end-to-end encryption third party application for the transaction, ensuring security and privacy among users.</td>
   </tr>
 </table>
 
