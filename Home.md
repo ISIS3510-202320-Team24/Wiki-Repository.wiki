@@ -17,7 +17,7 @@
 
 ### [Apps Reports Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/AppsReports)
 
-### [Sprint 1 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Sprint1)
+### [Sprint 1 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Sprint-1)
 
 ## Sprint 2
 
