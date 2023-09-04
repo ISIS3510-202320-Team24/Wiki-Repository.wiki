@@ -21,7 +21,7 @@ The proposal focuses on developing a mobile application that effectively address
 
 ## 11. Quality Scenarios 
 
-### QS 1
+### Quality Scenario 1
 
 <table>
   <tr>
@@ -46,7 +46,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 2
+### Quality Scenario 2
 
 <table>
   <tr>
@@ -71,7 +71,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 3
+### Quality Scenario 3
 
 <table>
   <tr>
@@ -96,7 +96,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 4
+### Quality Scenario 4
 
 <table>
   <tr>
@@ -121,7 +121,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 5
+### Quality Scenario 5
 
 <table>
   <tr>
@@ -146,7 +146,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 6
+### Quality Scenario 6
 
 <table>
   <tr>
@@ -171,7 +171,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 7
+### Quality Scenario 7
 
 <table>
   <tr>
@@ -196,7 +196,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 8
+### Quality Scenario 8
 
 <table>
   <tr>
@@ -221,7 +221,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 9
+### Quality Scenario 9
 
 <table>
   <tr>
@@ -246,7 +246,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 10
+### Quality Scenario 10
 
 <table>
   <tr>
@@ -271,7 +271,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 11
+### Quality Scenario 11
 
 <table>
   <tr>
@@ -296,7 +296,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### QS 12
+### Quality Scenario 12
 
 <table>
   <tr>
