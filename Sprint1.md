@@ -20,9 +20,7 @@ The proposal focuses on developing a mobile application that effectively address
 ## 9. Viva Voce
 ## 10. Functional Scenarios
 
-## 11. Quality Scenarios
-
-### 1. 
+## 11. Quality Scenarios 
 
 ### Scenario 1
 
@@ -46,6 +44,31 @@ The proposal focuses on developing a mobile application that effectively address
     <tr>
     <th>System Reaction</th>
     <td>The app immediately updates its interface, displaying all text and instructions in English, making it more accessible to the English-speaking student.</td>
+  </tr>
+</table>
+
+### Scenario 2
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>High Volume Course Material Search</td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td>Performance, Scalability</td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td>It's the start of a new semester, and thousands of students are simultaneously searching for specific course materials.</td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td>A student searches for a specific course material amidst the high traffic.</td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td>The app's backend services scale to handle the increased load, ensuring smooth search results and responsive user experience.</td>
   </tr>
 </table>
 
