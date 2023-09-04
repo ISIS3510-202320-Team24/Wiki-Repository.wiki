@@ -70,3 +70,253 @@ The proposal focuses on developing a mobile application that effectively address
     <td>The app's backend services scale to handle the increased load, ensuring smooth search results and responsive user experience.</td>
   </tr>
 </table>
+
+### Scenario 3
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 4
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 5
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 6
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 7
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 8
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 9
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 10
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 11
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
+
+### Scenario 12
+
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td></td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td></td>
+  </tr>
+</table>
