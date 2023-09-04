@@ -1,4 +1,5 @@
-# Sprint 1
+# Sprint 1 
+
 ## 1. Description
 
 ### Problem:
@@ -14,10 +15,8 @@ The proposal focuses on developing a mobile application that effectively address
 ## 3. Context Canvas
 ## 4. Personas
 ## 5. Empathy Maps
-## 6. Viva Voce
 ## 7. Business Questions
 ## 8. VD Map
-## 9. Viva Voce
 ## 10. Functional Scenarios
 
 ## 11. Quality Scenarios 
@@ -71,6 +70,3 @@ The proposal focuses on developing a mobile application that effectively address
     <td>The app's backend services scale to handle the increased load, ensuring smooth search results and responsive user experience.</td>
   </tr>
 </table>
-
-## 12. Viva Voce
-## 13. Viva Voce
