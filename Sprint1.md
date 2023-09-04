@@ -21,7 +21,7 @@ The proposal focuses on developing a mobile application that effectively address
 
 ## 11. Quality Scenarios 
 
-### Scenario 1
+### QS 1
 
 <table>
   <tr>
@@ -46,7 +46,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 2
+### QS 2
 
 <table>
   <tr>
@@ -71,7 +71,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 3
+### QS 3
 
 <table>
   <tr>
@@ -96,7 +96,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 4
+### QS 4
 
 <table>
   <tr>
@@ -121,7 +121,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 5
+### QS 5
 
 <table>
   <tr>
@@ -146,7 +146,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 6
+### QS 6
 
 <table>
   <tr>
@@ -171,7 +171,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 7
+### QS 7
 
 <table>
   <tr>
@@ -196,7 +196,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 8
+### QS 8
 
 <table>
   <tr>
@@ -221,7 +221,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 9
+### QS 9
 
 <table>
   <tr>
@@ -246,7 +246,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 10
+### QS 10
 
 <table>
   <tr>
@@ -271,7 +271,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 11
+### QS 11
 
 <table>
   <tr>
@@ -296,7 +296,7 @@ The proposal focuses on developing a mobile application that effectively address
   </tr>
 </table>
 
-### Scenario 12
+### QS 12
 
 <table>
   <tr>
