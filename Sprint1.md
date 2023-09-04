@@ -126,23 +126,23 @@ The proposal focuses on developing a mobile application that effectively address
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Low Battery Mode Operations</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Performance, Battery Consumption</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>A student is using the app on their mobile device, which is in low battery mode.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The student continues to browse and interact with the app.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app detects low battery mode and optimizes its operations, reducing animations and background tasks, to conserve battery life while still being functional.</td>
   </tr>
 </table>
 
