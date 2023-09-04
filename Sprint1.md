@@ -24,33 +24,30 @@ The proposal focuses on developing a mobile application that effectively address
 
 ### 1. 
 
-Scenario Name | NAME
-Quality Attributes | QA
-App Status and Context | ASC
-Changes in the Context | CC
-System Reaction | SR
+### Scenario 1
 
-### 2.
-
-### 3.
-
-### 4.
-
-### 5.
-
-### 6.
-
-### 7.
-
-### 8.
-
-### 9.
-
-### 10.
-
-### 11.
-
-### 12.
+<table>
+  <tr>
+    <th>Scenario Name</th>
+    <td>Switching Languages for International Students</td>
+  </tr>
+  <tr>
+    <th>Quality Attributes</th>
+    <td>Internationalization, Usability</td>
+  </tr>
+    <tr>
+    <th>App Status and Context</th>
+    <td>The app's default language is set to Spanish, and an international student who speaks English primarily uses it.</td>
+  </tr>
+    <tr>
+    <th>Changes in the Context</th>
+    <td>The student navigates to settings to change the app's language to English.</td>
+  </tr>
+    <tr>
+    <th>System Reaction</th>
+    <td>The app immediately updates its interface, displaying all text and instructions in English, making it more accessible to the English-speaking student.</td>
+  </tr>
+</table>
 
 ## 12. Viva Voce
 ## 13. Viva Voce
