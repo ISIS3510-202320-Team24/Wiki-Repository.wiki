@@ -16,6 +16,12 @@ Our mobile application offers a multifaceted value proposition to both students 
 ## 3. Context Canvas
 ## 4. Personas
 ## 5. Empathy Maps
+<img width="902" alt="Captura de pantalla 2023-09-05 a la(s) 12 09 52 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/d38aa97b-6593-41d8-b818-ce749c3826eb">
+<img width="895" alt="Captura de pantalla 2023-09-05 a la(s) 12 29 44 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/6e2985fd-6f23-40f2-9c32-294c40d6d534">
+<img width="900" alt="Captura de pantalla 2023-09-05 a la(s) 12 21 23 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/07009471-1f06-44e6-bc35-5d7745c04a7c">
+<img width="901" alt="Captura de pantalla 2023-09-05 a la(s) 1 41 18 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/53ed71be-d6d1-49c4-86da-2377b69ebc3e">
+<img width="962" alt="Captura de pantalla 2023-09-05 a la(s) 12 54 19 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/f77d13cc-f2b3-4126-922a-6b0fdec53faf">
+
 ## 7. Business Questions
 ## 8. VD Map
 ## 10. Functional Scenarios
