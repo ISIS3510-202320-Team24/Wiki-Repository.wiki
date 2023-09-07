@@ -183,23 +183,23 @@ Our mobile application offers a multifaceted value proposition to both students 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Search for Specific Course Materials</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Accessibility, Usability, Performance, Availability</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>The user is searching for specific course materials on the application.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The user types in keywords related to the desired course materials.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td> The app provides relevant search results quickly, offers accessible options for visually impaired users, and ensures the search functionality is always available.</td>
   </tr>
 </table>
 
