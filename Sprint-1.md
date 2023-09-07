@@ -208,23 +208,23 @@ Our mobile application offers a multifaceted value proposition to both students 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Resource Recycling and Sharing</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td> Accessibility, Usability, Security</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>The user is sharing course materials with others on the application.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The user selects materials to share with specific recipients.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app facilitates secure sharing, ensures accessibility for all users, and provides clear instructions for the sharing process.</td>
   </tr>
 </table>
 
@@ -233,23 +233,23 @@ Our mobile application offers a multifaceted value proposition to both students 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>User Feedback Handling</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td> Usability, Security, Scalability</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>The user submits feedback or issues related to the application.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>Users from various universities provide feedback at different times.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app securely collects, organizes, and responds to user feedback while ensuring scalability to handle feedback from a growing user base.</td>
   </tr>
 </table>
 
@@ -258,23 +258,23 @@ Our mobile application offers a multifaceted value proposition to both students 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Resource Availability Notification</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Usability, Accessibility, Availability</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>The user has marked a specific course material as "needed" in the application.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>Another user uploads the needed course material to the application.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app sends a notification to the user indicating the availability of the requested resource, ensuring the notification is accessible to all users and easily actionable within the app.</td>
   </tr>
 </table>
 
@@ -283,23 +283,23 @@ Our mobile application offers a multifaceted value proposition to both students 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Resource Rating and Feedback</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Usability, Security, Scalability</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>The user has accessed a course material and wants to provide feedback and rate it.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The user submits a rating and detailed feedback for the resource.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app securely records the user's feedback and rating, ensures that the feedback is anonymous if the user prefers, and maintains scalability to handle a growing volume of feedback from users across different universities.</td>
   </tr>
 </table>
 
@@ -308,22 +308,22 @@ Our mobile application offers a multifaceted value proposition to both students 
 <table>
   <tr>
     <th>Scenario Name</th>
-    <td></td>
+    <td>Resource Verification</td>
   </tr>
   <tr>
     <th>Quality Attributes</th>
-    <td></td>
+    <td>Security, Usability, Accessibility</td>
   </tr>
     <tr>
     <th>App Status and Context</th>
-    <td></td>
+    <td>A user is about to download a course material from the application.</td>
   </tr>
     <tr>
     <th>Changes in the Context</th>
-    <td></td>
+    <td>The user is uncertain about the authenticity and quality of the resource.</td>
   </tr>
     <tr>
     <th>System Reaction</th>
-    <td></td>
+    <td>The app provides features for verifying the authenticity of the resource, such as user reviews, author information, and source validation. It also ensures that users with disabilities can easily access this information, making informed decisions about resource downloads.</td>
   </tr>
 </table>
