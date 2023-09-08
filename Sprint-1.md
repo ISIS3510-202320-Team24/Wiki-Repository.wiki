@@ -115,7 +115,23 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 3 - Features analysis
 
+#### 1. Which app feature has the lowest engagement among users?
+**Justification:**
+ - [X] Does the question involve a time in which a functionality of the app has not being used?
+ - Yes. The question addresses the issue of low engagement, which implies periods of non-usage or low usage.
+ - [ ] Does the question involve information about the competence (similar apps)?
+ - No. The question does not make a direct reference to competitor apps or their features.
+ - [X] Does the answer have an impact in adding/removing/updating a feature/functionality?
+ - Yes. Identifying the least engaged feature can influence decisions about its modification, removal, or enhancement.
 
+#### 2. What are the most common features in competitor apps that our platform lacks?
+**Justification:**
+ - [X] Does the question involve a time in which a functionality of the app has not being used?
+ - No. This question focuses on the competence.
+ - [X] Does the question involve information about the competence (similar apps)?
+ - Yes. The question is directly asking about features in competitor apps.
+ - [X] Does the answer have an impact in adding/removing/updating a feature/functionality?
+ - Yes. Identifying missing features that competitors have can influence decisions about introducing new features or improving existing features to the app.
 
 ### Type 4 - Benefits from data
 
