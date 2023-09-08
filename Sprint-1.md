@@ -48,13 +48,13 @@ Our mobile application offers a multifaceted value proposition to both students 
 ### Type 3 - Features analysis
 
 1. Which app feature has the lowest engagement among users?
-**Justification:** Determine features that may need modifications or removal.
+- **Justification:** Determine features that may need modifications or removal.
 
 2. What are the most common features in competitor apps that our platform lacks?
-**Justification:** Stay competitive and ensure feature parity.
+- **Justification:** Stay competitive and ensure feature parity.
 
 3. Are there any requested features from the feedback section?
-**Justification:** Captures user desires for future updates.
+- **Justification:** Captures user desires for future updates.
 
 4. 
 
