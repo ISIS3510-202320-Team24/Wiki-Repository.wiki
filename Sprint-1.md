@@ -204,6 +204,9 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ## 8. VD Map
 
+![VDMAP](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/86ef3779-9b67-4b74-a1b0-360768d191a7)
+
+
 ## 10. Functional Scenarios
 
 1.	As Gilberto Santa Rosa, given the possibility of a spoofing attack, I want to create a checked profile within the app. The public profile must indicate I am a buyer, and must have my name, email address, phone number, address, and a photo of my face. This is helpful to me because I can verify that I am real the real Gilberto Santa Rosa to avoid scams and other negative things. I hope to click a button called register when I am entering the app for the first time, and then I can create my profile with a form that requires the data I mentioned before to be a checked account, finally I can see the marketplace as it is. I hope to do this with at least one hand and low battery.
