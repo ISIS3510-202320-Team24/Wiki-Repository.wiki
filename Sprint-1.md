@@ -29,14 +29,31 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 1 - App's telemetry
 
-1. What is the average loading time of the application across all devices?
-- **Justification:** Helps gauge application efficiency and user experience.
+### Type 1 - App's telemetry
+
+1. In which scenarios or under what conditions does the application's loading time increase to a point that it might cause user disruptions or crashes, across all devices?
+- **Justification:** Helps measure the application efficiency and get a sense of the user experience.
+
+	 - [x] Involves phone resources?  
+	 - Yes. Loading time and potential for disruptions can be influenced by the CPU, RAM, and Storage.
+	 - [x] Refers to possible points of failure, bugs, errors, or crashes? 
+	 - Yes. The question directly alludes to scenarios where increased loading times might lead to "user disruptions or crashes".
+	 - [x] Internal data used for answering the questions? 
+	 - Yes. Performance metrics, telemetry data, crash reports, are internal data.
+	 - [x] The answer will not be presented to the final user? 
+	 - Yes. Detailed analytics and potential problem scenarios are reserved for internal development and QA teams.
 
 2. Which section of the app do users most frequently encounter crashes?
 - **Justification:** Identifying crash hotspots can lead to more stable user experience.
 
-3. How much storage does the app consume on an average user's device?
-- **Justification:** Efficient use of device resources is crucial for user retention.
+	 - [x] Involves phone resources? 
+	 - Yes. Crashes can be influenced by phone resources such as CPU, RAM, Storage, GPU, and more.
+	 - [x] Refers to possible points of failure, bugs, errors, or crashes?
+	 - Yes. The BQ directly asks about sections where users encounter crashes, which relate to points of failure.
+	 - [x] Internal data used for answering the questions?
+	 - Yes. Crash reports and telemetry data, are internal data.
+	 - [x] The answer will not be presented to the final user?
+	 - Yes. Users won't be presented with detailed crash analytics or insights about which specific sections of the app are more probable to crash.
 
 ### Type 2 - Direct user experience improvement
 
