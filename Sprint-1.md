@@ -23,6 +23,36 @@ Our mobile application offers a multifaceted value proposition to both students 
 <img width="962" alt="Captura de pantalla 2023-09-05 a la(s) 12 54 19 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/f77d13cc-f2b3-4126-922a-6b0fdec53faf">
 
 ## 7. Business Questions
+
+### Type 1 - App's telemetry
+
+1. A
+2. B
+
+### Type 2 - Direct user experience improvement
+
+1. A
+2. B
+3. C
+4. D
+
+### Type 3 - Features analysis
+
+1. A
+2. B
+3. C
+4. D
+
+### Type 4 - Benefits from data
+
+1. A
+2. B
+
+### Type 5 - Mixed questions
+
+1. A
+2. B
+
 ## 8. VD Map
 ## 10. Functional Scenarios
 
