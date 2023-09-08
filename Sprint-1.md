@@ -153,20 +153,52 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 4 - Benefits from data
 
-1. Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?
+#### 1. **Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?**
 **Justification:**
+ - [X] Does the main purpose of this question involve making a profit?
+ - Yes. By targeting high-demand courses or materials through affiliate marketing, the business aims to increase revenue.
+ - [X] Does the question need to use as a data source the way in which your users interact with the app?
+ - Yes. The demand for courses or materials is calculated by user interactions.
+ - [X] Could the answer or related information be sold to third parties?
+ - Yes. Publishers, educational institutions, or bookstores might want to know which materials are in high demand.
+ - [X] Does the answer help you to put/locate some adds or publicity in your app?
+ - Yes. The business can place relevant ads based on the high-demand courses or materials.
+ - [X] Did you have to investigate previously who (external person / group of people) would be interested in the answer?
+ - Yes. Affiliate marketers, publishers, and other potential partners would be the primary interested parties.
 
-2. Are there peak transaction times during the academic year?
+#### 2. **Are there peak transaction times during the academic year?**
 **Justification:**
+ - [X] Does the main purpose of this question involve making a profit?
+ - Yes. Recognizing peak transaction times can guide promotional campaigns or other profit initiatives.
+ - [X] Does the question need to use as a data source the way in which your users interact with the app?
+ - Yes. Peak transaction times are calculated from user activities within the app.
+ - [X] Could the answer or related information be sold to third parties?
+ - Yes. This information might be useful to affiliate partners or advertisers targeting the student demographic.
+ - [X] Does the answer help you to put/locate some adds or publicity in your app?
+ - Yes. Ads can be strategically placed during peak times to maximize visibility and interaction.
+ - [X] Did you have to investigate previously who (external person / group of people) would be interested in the answer?
+ - Yes. Advertisers, affiliate partners, and other businesses targeting students would have interest in this data.
 
-3. What are the demographics of our most active users?
+#### 3. **What are the demographics of our most active users?**
 **Justification:**
+ - [X] Does the main purpose of this question involve making a profit?
+ - Yes. Understanding demographics can lead to better-targeted marketing strategies, aiming for increased revenue.
+ - [X] Does the question need to use as a data source the way in which your users interact with the app?
+ - Yes. Demographics are based on user profiles and the "most active" part depends on interactions.
+ - [X] Could the answer or related information be sold to third parties?
+ - Yes. Advertisers and businesses aiming at specific demographics would value this information.
+ - [X] Does the answer help you to put/locate some adds or publicity in your app?
+ - Yes. Ads can be tailored to match the demographics of the most active users.
+ - [X] Did you have to investigate previously who (external person / group of people) would be interested in the answer?
+ - Yes. Advertisers and businesses targeting specific demographics would be keen on this data.
 
 ### Type 5 - Mixed questions
 
 1. Considering our primary revenue is from transaction fees, are there certain times of the year (e.g., semester starts, exam periods) when transaction volumes peak?
+- **Justification:** Recognizing high-activity periods can assist in strategizing marketing campaigns or incentives during these times, optimizing the potential revenue from transaction fees.
 
 2. By analyzing user searches and transaction data, are there certain academic resources that can be highlighted as "Most Popular" or "Trending"?
+- **Justification:** Provides a feature enhancement based on user interaction data and can improve user experience.
 
 ## 8. VD Map
 
