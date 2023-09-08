@@ -153,11 +153,22 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 4 - Benefits from data
 
+1. Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?
+**Justification:**
 
+2. Are there peak transaction times during the academic year?
+**Justification:**
+
+3. What are the demographics of our most active users?
+**Justification:**
 
 ### Type 5 - Mixed questions
 
+1.
+**Justification:**
 
+2.
+**Justification:**
 
 ## 8. VD Map
 
