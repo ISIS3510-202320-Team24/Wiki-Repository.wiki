@@ -126,7 +126,7 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 #### 2. What are the most common features in competitor apps that our platform lacks?
 **Justification:**
- - [X] Does the question involve a time in which a functionality of the app has not being used?
+ - [ ] Does the question involve a time in which a functionality of the app has not being used?
  - No. This question focuses on the competence.
  - [X] Does the question involve information about the competence (similar apps)?
  - Yes. The question is directly asking about features in competitor apps.
