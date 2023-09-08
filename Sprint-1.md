@@ -25,37 +25,47 @@ Our mobile application offers a multifaceted value proposition to both students 
 <img width="901" alt="Captura de pantalla 2023-09-05 a la(s) 1 41 18 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/53ed71be-d6d1-49c4-86da-2377b69ebc3e">
 <img width="962" alt="Captura de pantalla 2023-09-05 a la(s) 12 54 19 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/f77d13cc-f2b3-4126-922a-6b0fdec53faf">
 
-## 7. Business Questions
+## Business Questions
 
 ### Type 1 - App's telemetry
 
-1. In which scenarios or under what conditions does the application's loading time increase to a point that it might cause user disruptions or crashes, across all devices?
+#### 1. **In which scenarios or under what conditions does the application's loading time increase to a point that it might cause user disruptions or crashes, across all devices?**
+**Justification:** Helps measure the application efficiency and get a sense of the user experience.
+- [x] Involves phone resources?  
+ - Yes. Loading time and potential for disruptions can be influenced by the CPU, RAM, and Storage.
+- [x] Refers to possible points of failure, bugs, errors, or crashes? 
+ - Yes. The question directly alludes to scenarios where increased loading times might lead to "user disruptions or crashes".
+ - [x] Internal data used for answering the questions? 
+ - Yes. Performance metrics, telemetry data, crash reports, are internal data.
+ - [x] The answer will not be presented to the final user? 
+ - Yes. Detailed analytics and potential problem scenarios are reserved for internal development and QA teams.
 
-- **Justification:**
-	 - [x] Involves phone resources?  
-	 - Yes. Loading time and potential for disruptions can be influenced by the CPU, RAM, and Storage.
-	 - [x] Refers to possible points of failure, bugs, errors, or crashes? 
-	 - Yes. The question directly alludes to scenarios where increased loading times might lead to "user disruptions or crashes".
-	 - [x] Internal data used for answering the questions? 
-	 - Yes. Performance metrics, telemetry data, crash reports, are internal data.
-	 - [x] The answer will not be presented to the final user? 
-	 - Yes. Detailed analytics and potential problem scenarios are reserved for internal development and QA teams.
-
-2. Which section of the app do users most frequently encounter crashes?
-
-- **Justification:**
-	 - [x] Involves phone resources? 
-	 - Yes. Crashes can be influenced by phone resources such as CPU, RAM, Storage, GPU, and more.
-	 - [x] Refers to possible points of failure, bugs, errors, or crashes?
-	 - Yes. The BQ directly asks about sections where users encounter crashes, which relate to points of failure.
-	 - [x] Internal data used for answering the questions?
-	 - Yes. Crash reports and telemetry data, are internal data.
-	 - [x] The answer will not be presented to the final user?
-	 - Yes. Users won't be presented with detailed crash analytics or insights about which specific sections of the app are more probable to crash.
+#### 2. **Which section of the app do users most frequently encounter crashes?**
+**Justification:** Identifying crash hotspots can lead to more stable user experience.
+ - [x] Involves phone resources? 
+ - Yes. Crashes can be influenced by phone resources such as CPU, RAM, Storage, GPU, and more.
+ - [x] Refers to possible points of failure, bugs, errors, or crashes?
+ - Yes. The BQ directly asks about sections where users encounter crashes, which relate to points of failure.
+ - [x] Internal data used for answering the questions?
+ - Yes. Crash reports and telemetry data, are internal data.
+ - [x] The answer will not be presented to the final user?
+ - Yes. Users won't be presented with detailed crash analytics or insights about which specific sections of the app are more probable to crash.
 
 ### Type 2 - Direct user experience improvement
 
-1.
+#### 1. **Based on a user's academic information (university, degree, semester, etc), what materials might they require in the upcoming semester?**
+- [x] Does the question involve the context of the user?
+- Yes. The context goes around the user's current academic status and enrolled courses.
+- [x] Does the question refer to personal information of the user?
+- Yes. The user's academic information is a piece of personal information.
+- [x] Does the question refer to information that is related to the user interactions with the app?
+- Yes. It involves their potential search patterns, potential wish-lists, potential listings, etc.
+- [x] Is the data used for answering the questions internal and could it be extended with external information?
+- Yes. Internal data would cover previous interactions, and external data like the university, degree or semester might provide added value.
+- [x] Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)?
+- Yes. Users might receive notifications or suggestions based on potential needs for the upcoming semester.
+- [x] Does the answer try to help/guide/remind to the user something?
+- Yes. This helps users prepare in advance for their upcoming courses, ensuring they have the necessary resources.
 
 2.
 
