@@ -13,7 +13,7 @@ The revenue model of our app is supported by several sources. First, we implemen
 ### Value proposal: 
 Our mobile application offers a multifaceted value proposition to both students and educational institutions. Firstly, we prioritize efficient resource sharing, streamlining the process of accessing and sharing academic materials, ultimately making it effortless for students to locate and utilize the resources crucial for their coursework. This not only saves them valuable time but also contributes to substantial cost savings as users can acquire these materials at a fraction of the cost of purchasing new ones, a particularly attractive feature for financially conscious students. Furthermore, our platform champions sustainability by promoting the reuse of academic materials, thereby reducing waste and aligning with the environmental efforts of educational institutions. Additionally, unlike the disorganized nature of social media groups and fragmented online resources, our application provides a well-organized and dependable platform dedicated to academic resource sharing, ensuring a trustworthy and efficient experience. It also fosters a sense of community, allowing users to connect with peers, educators, and institutions, enriching the overall educational experience. Lastly, for institutions and publishers, our platform offers the valuable opportunity to gain insights into student resource preferences and market trends, empowering them to make informed decisions and better cater to their target audience.
 
-## PAS
+## 2. PAS
 
 ## 3. Context Canvas
 
