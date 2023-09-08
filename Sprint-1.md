@@ -68,11 +68,20 @@ Our mobile application offers a multifaceted value proposition to both students 
 - [x] Does the answer try to help/guide/remind to the user something?
 - Yes. This helps users prepare in advance for their upcoming courses, ensuring they have the necessary resources.
 
-2.
-
-3.
-
-4.
+#### 2.  **Which academic resources from their past courses might a user consider selling on the platform?**
+**Justification:**
+- [x] Does the question involve the context of the user?
+- Yes. This question specifically addresses the user's past courses.
+- [x] Does the question refer to personal information of the user?
+- Yes. The user's academic courses and resources they might have acquired are personal to them.
+- [x] Does the question refer to information that is related to the user interactions with the app?
+- Yes. It involves their listing history or any resources they've browsed or searched for within the app.
+- [x] Is the data used for answering the questions internal and could it be extended with external information?
+- Yes. While the primary data comes from internal user listings and interactions, it could be supplemented with data from the university, degree, syllabus, semester, etc.
+- [x] Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)?
+- Yes. Users might receive a reminder or prompt to list resources they haven't yet considered selling.
+- [x] Does the answer try to help/guide/remind to the user something?
+- Yes. It reminds users of potential opportunities to sell unused resources they might have.
 
 ### Type 3 - Features analysis
 
