@@ -75,35 +75,15 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 3 - Features analysis
 
-1. Which app feature has the lowest engagement among users?
-- **Justification:** Determine features that may need modifications or removal.
 
-2. What are the most common features in competitor apps that our platform lacks?
-- **Justification:** Stay competitive and ensure feature parity.
-
-3. Are there any requested features from the feedback section?
-- **Justification:** Captures user desires for future updates.
-
-4. 
 
 ### Type 4 - Benefits from data
 
-1. Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?
-- **Justification:** Increases chances of successful affiliate marketing campaigns.
 
-2. Are there peak transaction times during the academic year?
-- **Justification:** Helps in strategizing promotions and campaigns.
-
-3. What are the demographics of our most active users?
-- **Justification:** Direct targeted ads or partnerships towards this demographic.
 
 ### Type 5 - Mixed questions
 
-1. Considering our primary revenue is from transaction fees, are there certain times of the year (e.g., semester starts, exam periods) when transaction volumes peak?
-- **Justification:** Recognizing high-activity periods can assist in strategizing marketing campaigns or incentives during these times, optimizing the potential revenue from transaction fees.
 
-2. By analyzing user searches and transaction data, are there certain academic resources that can be highlighted as "Most Popular" or "Trending"?
-- **Justification:** Provides a feature enhancement based on user interaction data and can improve user experience.
 
 ## 8. VD Map
 
