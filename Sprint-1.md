@@ -29,8 +29,6 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 1 - App's telemetry
 
-### Type 1 - App's telemetry
-
 1. In which scenarios or under what conditions does the application's loading time increase to a point that it might cause user disruptions or crashes, across all devices?
 
 - **Justification:**
