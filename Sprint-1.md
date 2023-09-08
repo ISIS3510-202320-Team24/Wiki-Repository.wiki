@@ -98,6 +98,21 @@ Our mobile application offers a multifaceted value proposition to both students 
 - [x] Does the answer try to help/guide/remind to the user something?
 - Yes. By implementing changes based on feedback, the app shows users that their input is valued.
 
+#### 4. **Considering the frequency of user's interactions, are there specific time periods during the semester when they are most active on the platform?**
+**Justification:**
+- [x] Does the question involve the context of the user?
+- Yes. It delves into understanding the user's activity patterns in relation to academic timelines.
+- [x] Does the question refer to personal information of the user?
+- Yes. The timing and frequency of the user's interactions are personal to them.
+- [x] Does the question refer to information that is related to the user interactions with the app?
+- Yes. It examines when and how often the user interacts with the platform.
+- [x] Is the data used for answering the questions internal and could it be extended with external information?
+- Yes. Primary data is derived from the user's activity logs, but this could be complemented with external academic calendars.
+- [x] Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)?
+- Yes. Insights about their interaction patterns might be shared to offer timely support or resource suggestions.
+- [x] Does the answer try to help/guide/remind to the user something?
+- Yes. The goal is to enhance their experience by improving platform features or support according to their usage patterns.
+
 ### Type 3 - Features analysis
 
 
