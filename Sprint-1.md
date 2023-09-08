@@ -26,15 +26,18 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 1 - App's telemetry
 
-1. A
-2. B
+1. What is the average loading time of the application across all devices?
+- **Justification:** Helps gauge application efficiency and user experience.
+
+2. Which section of the app do users most frequently encounter crashes?
+- **Justification:** Identifying crash hotspots can lead to more stable user experience.
+
+3. How much storage does the app consume on an average user's device?
+- **Justification:** Efficient use of device resources is crucial for user retention.
 
 ### Type 2 - Direct user experience improvement
 
-1. A
-2. B
-3. C
-4. D
+
 
 ### Type 3 - Features analysis
 
