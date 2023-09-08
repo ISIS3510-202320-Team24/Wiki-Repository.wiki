@@ -32,8 +32,8 @@ Our mobile application offers a multifaceted value proposition to both students 
 ### Type 1 - App's telemetry
 
 1. In which scenarios or under what conditions does the application's loading time increase to a point that it might cause user disruptions or crashes, across all devices?
-- **Justification:** Helps measure the application efficiency and get a sense of the user experience.
 
+- **Justification:**
 	 - [x] Involves phone resources?  
 	 - Yes. Loading time and potential for disruptions can be influenced by the CPU, RAM, and Storage.
 	 - [x] Refers to possible points of failure, bugs, errors, or crashes? 
@@ -44,8 +44,8 @@ Our mobile application offers a multifaceted value proposition to both students 
 	 - Yes. Detailed analytics and potential problem scenarios are reserved for internal development and QA teams.
 
 2. Which section of the app do users most frequently encounter crashes?
-- **Justification:** Identifying crash hotspots can lead to more stable user experience.
 
+- **Justification:**
 	 - [x] Involves phone resources? 
 	 - Yes. Crashes can be influenced by phone resources such as CPU, RAM, Storage, GPU, and more.
 	 - [x] Refers to possible points of failure, bugs, errors, or crashes?
