@@ -133,6 +133,24 @@ Our mobile application offers a multifaceted value proposition to both students 
  - [X] Does the answer have an impact in adding/removing/updating a feature/functionality?
  - Yes. Identifying missing features that competitors have can influence decisions about introducing new features or improving existing features to the app.
 
+#### 3. Over the past six months, which existing feature has seen a significant decrease in usage, and is this trend mirrored in our competitors' apps?
+**Justification:**
+ - [X] Does the question involve a time in which a functionality of the app has not being used?
+ - Yes. The question seeks to identify features that have seen decreased usage over a specified timeframe.
+ - [X] Does the question involve information about the competence (similar apps)?
+ - Yes. The question attempts to understand if the decline in feature usage is also observed in competitor apps or if it's just a problem with our app.
+ - [X] Does the answer have an impact in adding/removing/updating a feature/functionality?
+ - Yes. Identifying a declining feature can lead to decisions to update, or potentially remove it.
+
+#### 4.  Over the past quarter, how often has the "Listing Feature" for academic materials been utilized compared to previous quarters?
+**Justification:**
+ - [X] Does the question involve a time in which a functionality of the app has not being used?
+ - Yes. The focus is on the possible change (over a specific timeframe) in the usage frequency of the key feature of our app: "Listing Feature".
+ - [ ] Does the question involve information about the competence (similar apps)?
+ - No. The question does not make a direct reference to competitor apps or their features.
+ - [X] Does the answer have an impact in adding/removing/updating a feature/functionality?
+ - Yes. If there exists notable changes in the use of that specific feature, decisions such as update or remove, can be taken.
+
 ### Type 4 - Benefits from data
 
 
