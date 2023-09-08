@@ -164,11 +164,9 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### Type 5 - Mixed questions
 
-1.
-**Justification:**
+1. Considering our primary revenue is from transaction fees, are there certain times of the year (e.g., semester starts, exam periods) when transaction volumes peak?
 
-2.
-**Justification:**
+2. By analyzing user searches and transaction data, are there certain academic resources that can be highlighted as "Most Popular" or "Trending"?
 
 ## 8. VD Map
 
