@@ -14,6 +14,9 @@ The revenue model of our app is supported by several sources. First, we implemen
 Our mobile application offers a multifaceted value proposition to both students and educational institutions. Firstly, we prioritize efficient resource sharing, streamlining the process of accessing and sharing academic materials, ultimately making it effortless for students to locate and utilize the resources crucial for their coursework. This not only saves them valuable time but also contributes to substantial cost savings as users can acquire these materials at a fraction of the cost of purchasing new ones, a particularly attractive feature for financially conscious students. Furthermore, our platform champions sustainability by promoting the reuse of academic materials, thereby reducing waste and aligning with the environmental efforts of educational institutions. Additionally, unlike the disorganized nature of social media groups and fragmented online resources, our application provides a well-organized and dependable platform dedicated to academic resource sharing, ensuring a trustworthy and efficient experience. It also fosters a sense of community, allowing users to connect with peers, educators, and institutions, enriching the overall educational experience. Lastly, for institutions and publishers, our platform offers the valuable opportunity to gain insights into student resource preferences and market trends, empowering them to make informed decisions and better cater to their target audience.
 
 ## 3. Context Canvas
+
+![Context Canvas](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/475b6529-160b-4457-9c3d-1ca37f23605f)
+
 ## 4. Personas
 ## 5. Empathy Maps
 <img width="902" alt="Captura de pantalla 2023-09-05 a la(s) 12 09 52 p m" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/d38aa97b-6593-41d8-b818-ce749c3826eb">
