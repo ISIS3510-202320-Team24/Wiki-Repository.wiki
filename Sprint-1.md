@@ -83,6 +83,21 @@ Our mobile application offers a multifaceted value proposition to both students 
 - [x] Does the answer try to help/guide/remind to the user something?
 - Yes. It assists users in finding resources they might need but haven't yet considered.
 
+#### 3. **Based on the user's feedback and reviews, what improvements might enhance their app experience?**
+**Justification:**
+- [x] Does the question involve the context of the user?
+- Yes. The focus here is on the user's feedback and overall experience with the app.
+- [x] Does the question refer to personal information of the user?
+- Yes. User feedback and reviews are personal information.
+- [x] Does the question refer to information that is related to the user interactions with the app?
+- Yes. Feedback and reviews are direct results of their interactions and experiences with the app.
+- [x] Is the data used for answering the questions internal and could it be extended with external information?
+	- Yes. While feedback and reviews are internal, UX benchmarks or surveys could supplement insights.
+- [x] Will the answer be presented to the final user (as a reminder, notification, icon in the app, email,etc..)?
+- Yes. Users might see app updates or modifications based on collective feedback.
+- [x] Does the answer try to help/guide/remind to the user something?
+- Yes. By implementing changes based on feedback, the app shows users that their input is valued.
+
 ### Type 3 - Features analysis
 
 
