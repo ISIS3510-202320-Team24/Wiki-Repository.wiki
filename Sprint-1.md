@@ -534,3 +534,7 @@ Number | Problem | Alternatives | Solution
     <td>The app provides features for verifying the authenticity of the resource, such as user reviews, author information, and source validation. It also ensures that users with disabilities can easily access this information, making informed decisions about resource downloads.</td>
   </tr>
 </table>
+
+## 12. Ethics Video
+
+![Ethics Video](https://drive.google.com/file/d/18YUj2HiKwku9jDa7WaCBuAfuI_jQWYdv/view?usp=drive_link)
