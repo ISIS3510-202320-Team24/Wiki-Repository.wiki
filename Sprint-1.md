@@ -537,4 +537,4 @@ Number | Problem | Alternatives | Solution
 
 ## 12. Ethics Video
 
-![Ethics Video](https://drive.google.com/file/d/18YUj2HiKwku9jDa7WaCBuAfuI_jQWYdv/view?usp=drive_link)
+[Ethics Video](https://drive.google.com/file/d/18YUj2HiKwku9jDa7WaCBuAfuI_jQWYdv/view?usp=drive_link)
