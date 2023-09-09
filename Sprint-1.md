@@ -36,11 +36,11 @@ Number | Problem | Alternatives | Solution
 ![Context Canvas](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/475b6529-160b-4457-9c3d-1ca37f23605f)
 
 ## 4. Personas
-### a)
+### a) Prospective Personas
 ![Persona of a Stationery Store](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/403c0fea-5127-4d0c-a538-59750fbbe23f)
 ![Persona1EditableFinalizado drawio (3)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/cf9deddd-615b-4130-8666-26ad06a7a2c0)
 ![Persona2EditableFinalizado drawio (4)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/78856cdd-b0e2-46c0-a56c-7f0920f9bc6c)
-### b)
+### b) Analytics Personas
 ![AnalyticPersona](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/c17c5da1-0a24-499e-8bc4-b7bb00621fbe)
 
 ## 5. Empathy Maps
