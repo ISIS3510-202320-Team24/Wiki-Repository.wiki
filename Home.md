@@ -19,6 +19,8 @@
 
 ### [Sprint 1 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Sprint-1)
 
+### [MS7 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/MS7)
+
 ## Sprint 2
 
 ## Sprint 3
