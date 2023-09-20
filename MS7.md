@@ -8,7 +8,7 @@ In addition ,our mobile application goes beyond conventional resource sharing by
 2. Increasing user engagement as students find materials aligned with their needs.
 3. Boosting academic performance by connecting students with relevant resources.
 
-Real-time updates and notifications keep users abreast of the latest educational materials, trends, and vital announcements, fostering a dynamic and engaging learning environment. This updates and notifications add value by:
+The other element it has are real-time updates and notifications that keep users up to date with the latest educational materials, trends and vital announcements, fostering a dynamic and attractive learning environment. These updates and notifications add value by:
 
 1. Keeping users informed about the latest educational materials and trends.
 2. Creating a dynamic learning environment, promoting continuous engagement.
