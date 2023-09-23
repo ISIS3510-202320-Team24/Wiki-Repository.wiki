@@ -14,3 +14,39 @@ The other element it has are real-time updates and notifications that keep users
 2. Creating a dynamic learning environment, promoting continuous engagement.
 3. Increasing the perceived value of your application by delivering timely information.
 ## Views
+
+First of all, the mockups (not prototyping) was made in figma, this is the link: https://www.figma.com/file/xLX0PIoFs6JhtluAa1bt64/Moviles?type=design&node-id=0%3A1&mode=design&t=QoArAwvJYAwb98Ws-1
+
+### For iOS 
+Explore
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/6769bf2c-8e61-434d-a81d-23be2f5bf5e1)
+Login
+Home
+Favorites
+Product Detail
+Map
+Profile
+SignUp
+Search
+Chats
+Chat Opened
+Upload
+Upload 2
+New Post
+
+###For Android 
+Explore
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/6769bf2c-8e61-434d-a81d-23be2f5bf5e1)
+Login
+Home
+Favorites
+Product Detail
+Map
+Profile
+SignUp
+Search
+Chats
+Chat Opened
+Upload
+Upload 2
+New Post
