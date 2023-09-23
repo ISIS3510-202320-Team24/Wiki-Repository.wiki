@@ -49,7 +49,6 @@ New Post
 
 ###For Android 
 Explore
-![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/6769bf2c-8e61-434d-a81d-23be2f5bf5e1)
 Login
 Home
 Favorites
