@@ -15,24 +15,37 @@ The other element it has are real-time updates and notifications that keep users
 3. Increasing the perceived value of your application by delivering timely information.
 ## Views
 
-First of all, the mockups (not prototyping) was made in figma, this is the link: https://www.figma.com/file/xLX0PIoFs6JhtluAa1bt64/Moviles?type=design&node-id=0%3A1&mode=design&t=QoArAwvJYAwb98Ws-1
+First of all, the mockups (not prototyping) were made in figma, this is the link: https://www.figma.com/file/xLX0PIoFs6JhtluAa1bt64/Moviles?type=design&node-id=0%3A1&mode=design&t=QoArAwvJYAwb98Ws-1
 
 ### For iOS 
 Explore
 ![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/6769bf2c-8e61-434d-a81d-23be2f5bf5e1)
 Login
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/37efe9ce-43bd-4e80-bddb-d551b7b8ee95)
 Home
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3c35a863-bedc-41a5-a07b-67d78a5249ba)
 Favorites
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/50d90c7e-e948-4046-ad6e-18afcc9b7bef)
 Product Detail
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/a4a8ec44-34e3-416a-8617-c4104430260c)
 Map
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/a0142c5d-3352-4cc3-b893-0655c05ffac1)
 Profile
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/e971b5f3-5872-4d2a-ab9d-67063f02e76c)
 SignUp
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/4bd09cb9-c589-4730-8c20-da4b2b04f843)
 Search
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/5087f69f-1549-4ff5-a22b-8eef48f30d13)
 Chats
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/bddc6c47-c511-4f76-9549-ee4da679450a)
 Chat Opened
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/286f2238-d744-48ea-9f4f-03f68fd3d581)
 Upload
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/4c475dc6-c3db-4ef8-b38e-d97ffe2da9d9)
 Upload 2
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/c8617efc-f578-424d-a37a-d1462ec9cee3)
 New Post
+![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/7bd58d06-cf45-4ef9-ba17-bb9e74cea33e)
 
 ###For Android 
 Explore
