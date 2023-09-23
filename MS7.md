@@ -47,7 +47,7 @@ First of all, the mockups (not prototyping) were made in figma, this is the link
 #### New Post
 ![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/7bd58d06-cf45-4ef9-ba17-bb9e74cea33e)
 
-###For Android 
+### For Android 
 #### Explore
 ![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/0c53a042-6b8b-469c-a0e5-ba7c50b430d1)
 
