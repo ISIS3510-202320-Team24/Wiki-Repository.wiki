@@ -15,7 +15,10 @@ The other element it has are real-time updates and notifications that keep users
 3. Increasing the perceived value of your application by delivering timely information.
 ## Views
 
-First of all, the mockups (not prototyping) were made in figma, this is the link: https://www.figma.com/file/xLX0PIoFs6JhtluAa1bt64/Moviles?type=design&node-id=0%3A1&mode=design&t=QoArAwvJYAwb98Ws-1
+Video 
+
+https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/62941bd7-420c-43b1-972c-36df0603ed14
+
 
 ### For iOS 
 #### Explore
@@ -90,3 +93,4 @@ First of all, the mockups (not prototyping) were made in figma, this is the link
 #### New Post
 ![image](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/332c9b20-f776-4aef-9176-f2e52623647f)
 
+### Sprint 2 Deliverable
