@@ -49,12 +49,62 @@ Design Patterns and Tactics used in the app:
 #### Flutter Client
 ![andoid drawio](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/a25fc8e8-a327-4984-ad74-faf744b93b65)
 
-
 The Flutter client follows the BLoC (Business Logic Component) architectural pattern, which encourages a reactive and highly maintainable codebase.
 Design Patterns and Tactics:
 - BLoC Pattern: Manages state and business logic, ensuring a clear separation of concerns.
 - Dependency Injection: Enhances testability and enables the swapping of components seamlessly.
 - Provider Pattern: Facilitates state management and data sharing across widgets.
 - Clean Architecture: Separates the UI, application, and data layers, enhancing maintainability.
+
+### 3.	GraphQL Server Architecture (Hasura)
+
+//diag
+Hasura provides a powerful, serverless GraphQL platform with adaptability to new schemas and a way to retrieve information easily.
+Design Patterns and Tactics:
+- GraphQL Schema Stitching: Combines multiple schemas for extensibility.
+- Web Service Broker Pattern: Facilitates the interpretation of various request types, including REST and GraphQL queries, enhancing flexibility.
+- Repository Pattern: Isolates data access and enforces a structured data retrieval process.
+- Caching Strategies: Utilizes Hasura's caching system for optimizing frequently requested data.
+
+### 4.	Data Flow
+//diag
+
+This diagram illustrates the seamless flow of data from the database to the GraphQL server and finally to the client applications.
+
+### 5.	Communication Patterns
+
+We established a pipe and filter on the Server side, is this, the one that will retrieve the request and translate it, to a valid request, in this specific case, we are able to receive, XML, JSON or Rest requests to our Server, so basically we have 3 different types of communication enhancing portability, velocity and availability to any new requirement.
+
+The communication patterns depict how data is efficiently exchanged between clients and the server. Unishop primarily relies on GraphQL queries and mutations for flexible data retrieval.
+
+### 6.	Scalability and Performance Considerations
+
+Unishop's architecture is designed to scale horizontally and handle a substantial user load. Key strategies include:
+- Load Balancing: Distributes incoming traffic evenly to ensure optimal resource utilization.
+- Caching: Utilizes Hasura's caching system and client-side caching to reduce server load.
+- Microservices: Considers future decomposition into microservices for granular scalability.
+
+### 7.	Security and Authentication
+Security is a top priority in Unishop, and the following measures are implemented:
+- JWT (JSON Web Token) Authentication: Securely identifies users and controls access to resources.
+- Role-Based Access Control (RBAC): Restricts actions based on user roles.
+- HTTPS: Ensures data transmission between clients and the server is encrypted.
+- Rate Limiting: Prevents abuse and unauthorized access.
+
+### 8.	Deployment Diagram
+//diag
+
+- This diagram illustrates the physical infrastructure where Unishop's components are deployed, including cloud providers and server instances.
+
+### 9.	Error Handling and Resilience
+Unishop prioritizes error handling and resilience:
+- Graceful Degradation: The system gracefully handles failures and minimizes service disruptions.
+- Monitoring and Alerting: Implements monitoring solutions to detect issues promptly, In this case those are implimented in our GraphQL, server side.
+- Failover Mechanisms: Ensures continuity of service through redundancy and backups.
+
+### 10.	Conclusion
+In conclusion, Unishop's architecture incorporates industry best practices, design patterns, and tactics to deliver a robust, scalable, and secure e-commerce platform. The chosen architectural styles, such as MVC, BLoC, and GraphQL, provide clear separation of concerns and promote maintainability. The deployment strategies ensure high availability, while security measures protect user data. By considering scalability, performance, and resilience, Unishop is poised for growth and success.
+
+
 
 ## 7. List of implemented features (IF)
