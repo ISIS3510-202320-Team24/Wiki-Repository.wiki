@@ -29,6 +29,6 @@ Complementing these client-side endeavors, the GraphQL server, hosted on Hasura,
 In this document, we delve deeper into the architectural intricacies of Unishop, exploring communication patterns, data flow, scalability strategies, security measures, deployment considerations, error handling, and resilience mechanisms. Our overarching aim is to provide an insightful and comprehensive view of the architectural decisions underpinning Unishop, setting the stage for a robust, scalable, and secure e-commerce ecosystem poised for growth and success.
 
 ### 1.	High-Level Architecture
-![High-Level-Architecure](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/4741bd51-c4a4-432b-9795-93111b60cb0e)
+![high-level](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/87c92baf-f711-43dd-8e05-3709fa7baa79)
 
-Unishop adopts a "Client-Server" architectural style to accommodate multiple devices (iOS in Swift and Android in Flutter). The architecture emphasizes scalability and maintainability, and also we provide a pipe and filter architecture to understand and filter the request, no matter how those are being sent (in Json or XML) or if the request is missing something, we will be filtering request there, to prevent damage in the Back, graphQL server.
+Unishop adopts a "Client-Server" architectural style to accommodate multiple devices (iOS in Swift and Android in Flutter). The architecture emphasizes scalability and maintainability, and also we provide a pipe and filter architecture to understand and filter the request, no matter how those are being sent (in Json or XML) or if the request is missing something, we will be filtering requests there, to prevent damage in the Back, graphQL server.
