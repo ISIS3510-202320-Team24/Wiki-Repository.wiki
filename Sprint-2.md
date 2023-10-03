@@ -55,3 +55,5 @@ Design Patterns and Tactics:
 - Dependency Injection: Enhances testability and enables the swapping of components seamlessly.
 - Provider Pattern: Facilitates state management and data sharing across widgets.
 - Clean Architecture: Separates the UI, application, and data layers, enhancing maintainability.
+
+## 7. List of implemented features (IF)
