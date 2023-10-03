@@ -106,5 +106,10 @@ Unishop prioritizes error handling and resilience:
 In conclusion, Unishop's architecture incorporates industry best practices, design patterns, and tactics to deliver a robust, scalable, and secure e-commerce platform. The chosen architectural styles, such as MVC, BLoC, and GraphQL, provide clear separation of concerns and promote maintainability. The deployment strategies ensure high availability, while security measures protect user data. By considering scalability, performance, and resilience, Unishop is poised for growth and success.
 
 
-
 ## 7. List of implemented features (IF)
+
+### iOS Features
+
+a. **Sensor - Enhanced Safety with Proactive Help Alerts:** We implemented a functionality of help alerts to protect our community and enhance the use of ourm platform. This works in the following way: Upon obtaining permission to access the user's location, a "Send HELP" button becomes available at the bottom of the ProfileView. Users can activate this alert in situations of danger, such as during a transaction with an unfamiliar (stranger) party. Once activated, the application computes the user's geolocation, utilizing their latitude and longitude, and transmits an alert to nearby users.
+
+b. **Tailored recommendations:** On the home page, there's an option where users can view the product recommendations (in grid-form visualization) the platform has for them, based on their profile (degree and semester). This answers the BQ type 2 (Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester?)
