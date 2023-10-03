@@ -114,9 +114,9 @@ a. **Sensor Feature:** We implemented a functionality of help alerts to protect 
 
 b. **Tailored Recommendations Feature:** On the home page, there's an option where users can view the product recommendations (in grid-form visualization) the platform has for them, based on their profile (degree and semester). This answers the BQ type 2 (Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester?)
 
-c. **Context Aware Feature **:
+c. **Context Aware Feature:** 
 
-d. **Smart Feature:**
+d. **Smart Feature:** We consider the tailored recommendations feature as a smart feature, because we require to calculate through an algorithm, the suitable products for an specific user, based on it's personal information.
 
 e. **Authentication Feature:**
 
