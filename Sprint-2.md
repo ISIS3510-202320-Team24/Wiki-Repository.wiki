@@ -47,6 +47,7 @@ Design Patterns and Tactics used in the app:
 - Dependency Injection: Promotes flexibility and testability by allowing components to be easily replaced or modified.
 
 #### Flutter Client
+![andoid drawio](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/a25fc8e8-a327-4984-ad74-faf744b93b65)
 
 
 The Flutter client follows the BLoC (Business Logic Component) architectural pattern, which encourages a reactive and highly maintainable codebase.
