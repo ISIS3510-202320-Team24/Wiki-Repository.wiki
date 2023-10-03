@@ -35,7 +35,7 @@ Unishop adopts a "Client-Server" architectural style to accommodate multiple dev
 
 ### 2.	Client-Side Architecture (Swift and Flutter)
 
-#### o	Swift Client
+#### Swift Client
 ![ios drawio-2](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/b62b2d1e-b370-467d-9b4a-526835161691)
 
 The Swift client leverages the Model-View-Controller (MVC) architectural pattern for separation of concerns, ensuring modularity and testability.
@@ -46,7 +46,7 @@ Design Patterns and Tactics used in the app:
 - MVVM (Model-View-ViewModel) Pattern: Enhances the separation of UI logic and business logic.
 - Dependency Injection: Promotes flexibility and testability by allowing components to be easily replaced or modified.
 
-#### o	Flutter Client
+#### Flutter Client
 
 
 The Flutter client follows the BLoC (Business Logic Component) architectural pattern, which encourages a reactive and highly maintainable codebase.
