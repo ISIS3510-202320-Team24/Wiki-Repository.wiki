@@ -6,8 +6,6 @@
 
 #### **1. Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester?**
 
-#### 2.  **Based on a user's trading history, what other academic resources might they be interested in for the coming semester?**
-
 ### Type 3 - Features analysis
 
 #### 1. What are the most common features in competitor apps that our platform lacks?
