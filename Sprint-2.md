@@ -91,7 +91,8 @@ Security is a top priority in Unishop, and the following measures are implemente
 - Rate Limiting: Prevents abuse and unauthorized access.
 
 ### 8.	Deployment Diagram
-//diag
+![despliegue](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/49ca090d-45cb-4836-8816-939762c282d1)
+
 
 - This diagram illustrates the physical infrastructure where Unishop's components are deployed, including cloud providers and server instances.
 
