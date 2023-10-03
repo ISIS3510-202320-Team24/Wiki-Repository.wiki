@@ -68,9 +68,7 @@ Design Patterns and Tactics:
 - Caching Strategies: Utilizes Hasura's caching system for optimizing frequently requested data.
 
 ### 4.	Data Flow
-//diag
-
-This diagram illustrates the seamless flow of data from the database to the GraphQL server and finally to the client applications.
+In the late model, we saw that the data flow is basically through an ORM, that retrieves the info from the DB, then we send the info through the server (GraphQL) as an object and finally we send a JSON as response to the client devices.
 
 ### 5.	Communication Patterns
 
