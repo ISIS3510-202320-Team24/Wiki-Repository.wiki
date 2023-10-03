@@ -57,8 +57,9 @@ Design Patterns and Tactics:
 - Clean Architecture: Separates the UI, application, and data layers, enhancing maintainability.
 
 ### 3.	GraphQL Server Architecture (Hasura)
+![graphql drawio](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/ae822749-33cd-49b0-85ef-75386834bab1)
 
-//diag
+
 Hasura provides a powerful, serverless GraphQL platform with adaptability to new schemas and a way to retrieve information easily.
 Design Patterns and Tactics:
 - GraphQL Schema Stitching: Combines multiple schemas for extensibility.
