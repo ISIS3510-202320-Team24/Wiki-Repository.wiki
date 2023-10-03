@@ -61,7 +61,7 @@ Design Patterns and Tactics:
 
 
 Hasura provides a powerful, serverless GraphQL platform with adaptability to new schemas and a way to retrieve information easily.
-Design Patterns and Tactics:
+Design Patterns and Tactics, in the controller is being implemented caching services:
 - GraphQL Schema Stitching: Combines multiple schemas for extensibility.
 - Web Service Broker Pattern: Facilitates the interpretation of various request types, including REST and GraphQL queries, enhancing flexibility.
 - Repository Pattern: Isolates data access and enforces a structured data retrieval process.
