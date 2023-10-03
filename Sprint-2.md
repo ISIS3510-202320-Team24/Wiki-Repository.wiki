@@ -4,17 +4,19 @@
 
 ### Type 2 - Direct user experience improvement
 
-#### 1. **Based on a user's academic information (degree, semester) what materials might they require in the upcoming semester?**
+#### 1.  **Based on a user's academic information (university, degree, semester, etc), what materials might they require in the upcoming semester?**
+
+#### 2.  **Based on a user's trading history, what other academic resources might they be interested in for the coming semester?**
 
 ### Type 3 - Features analysis
 
-#### 1. **What are the most common features in competitor apps that our platform lacks?**
+#### 1. What are the most common features in competitor apps that our platform lacks?
 
 ### Type 4 - Benefits from data
 
-#### 1. **Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?**
+#### 1.  **Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?**
 
-#### 1. **What are the demographics of our most active users that can be targeted for affiliate marketing partnerships?**
+#### 2.  **What are the demographics of our most active users taht can be targeted for affiliate marketing partnerships?**
 
 ## Architecture of Unshod
 
@@ -30,3 +32,26 @@ In this document, we delve deeper into the architectural intricacies of Unishop,
 ![high-level](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/87c92baf-f711-43dd-8e05-3709fa7baa79)
 
 Unishop adopts a "Client-Server" architectural style to accommodate multiple devices (iOS in Swift and Android in Flutter). The architecture emphasizes scalability and maintainability, and also we provide a pipe and filter architecture to understand and filter the request, no matter how those are being sent (in Json or XML) or if the request is missing something, we will be filtering requests there, to prevent damage in the Back, graphQL server.
+
+### 2.	Client-Side Architecture (Swift and Flutter)
+
+#### o	Swift Client
+![ios drawio-2](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/b62b2d1e-b370-467d-9b4a-526835161691)
+
+The Swift client leverages the Model-View-Controller (MVC) architectural pattern for separation of concerns, ensuring modularity and testability.
+
+Design Patterns and Tactics used in the app:
+- Singleton Pattern: Utilized for managing REST endpoints to maintain a single point of control.
+- Repository Pattern: Organizes data access and encapsulates database interactions, promoting code reusability.
+- MVVM (Model-View-ViewModel) Pattern: Enhances the separation of UI logic and business logic.
+- Dependency Injection: Promotes flexibility and testability by allowing components to be easily replaced or modified.
+
+#### o	Flutter Client
+
+
+The Flutter client follows the BLoC (Business Logic Component) architectural pattern, which encourages a reactive and highly maintainable codebase.
+Design Patterns and Tactics:
+- BLoC Pattern: Manages state and business logic, ensuring a clear separation of concerns.
+- Dependency Injection: Enhances testability and enables the swapping of components seamlessly.
+- Provider Pattern: Facilitates state management and data sharing across widgets.
+- Clean Architecture: Separates the UI, application, and data layers, enhancing maintainability.
