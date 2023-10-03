@@ -4,17 +4,17 @@
 
 ### Type 2 - Direct user experience improvement
 
-#### 1.  **Based on a user's academic information (degree, semester, etc), what materials might they require in the upcoming semester?**
+#### 1. **Based on a user's academic information (degree, semester) what materials might they require in the upcoming semester?**
 
 ### Type 3 - Features analysis
 
-#### 1. What are the most common features in competitor apps that our platform lacks?
+#### 1. **What are the most common features in competitor apps that our platform lacks?**
 
 ### Type 4 - Benefits from data
 
-#### 1.  **Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?**
+#### 1. **Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?**
 
-#### 2.  **What are the demographics of our most active users taht can be targeted for affiliate marketing partnerships?**
+#### 1. **What are the demographics of our most active users that can be targeted for affiliate marketing partnerships?**
 
 ## Architecture of Unshod
 
