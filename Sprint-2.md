@@ -4,7 +4,7 @@
 
 ### Type 2 - Direct user experience improvement
 
-#### 1.  **Based on a user's academic information (university, degree, semester, etc), what materials might they require in the upcoming semester?**
+#### **1. Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester?**
 
 #### 2.  **Based on a user's trading history, what other academic resources might they be interested in for the coming semester?**
 
