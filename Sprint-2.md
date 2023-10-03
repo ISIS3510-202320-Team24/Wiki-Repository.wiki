@@ -121,3 +121,5 @@ d. **Smart Feature:** We consider the tailored recommendations feature as a smar
 e. **Authentication Feature:**
 
 f. **External Services (backend connection) Features**: Besides authentication (which requires a backend connection), we've implemented many more features which require this communication. Firstly, on the home page of our application, we are making a **GET products** request in order to display the products in a grid-style way, sorted from recent to oldest, for users to visualize them. Second of all, we're making a **GET product by ID** request, in order to display it's information on the ProductDetailView. We're also doing a **POST product** when creating a product on the NewPostView. Lastly, as we stated previously, we're making a **POST alert and GET alerts** requests, in order to make the sensor-functionality work fine, this alerts are stored on a table, so it's easy to know the available or active alerts and in what time they where created at.
+
+### Android Features
