@@ -18,6 +18,8 @@
 
 ## 2. Analytics pipeline (AP)
 
+![Historical timeline](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/8a793fcc-508c-466f-9418-31c8f9b8447c)
+
 ## 3. Architecture of Unshod
 
 The Unishop architecture is meticulously designed to deliver a cutting-edge e-commerce platform capable of catering to a diverse user base across multiple devices. This architectural framework, rooted in a "Client-Server" style of architecture, offers a robust foundation that accommodates iOS devices developed in Swift and Android devices built with Flutter. The core of Unishop's server infrastructure is powered by GraphQL, leveraging cloud-based capabilities through Hasura, coupled with a PostgreSQL database hosted on Neon.tech. These architectural choices are underpinned by a rich tapestry of design patterns, tactics, and styles to ensure scalability, maintainability, security, and performance at the highest level.
