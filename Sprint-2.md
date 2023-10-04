@@ -110,7 +110,7 @@ In conclusion, Unishop's architecture incorporates industry best practices, desi
 
 ### iOS Features
 
-a. **Sensor Feature:** We implemented a functionality of help alerts to protect our community and enhance the use of ourm platform. This works in the following way: Upon obtaining permission to access the user's location, a "Send HELP" button becomes available at the bottom of the ProfileView. Users can activate this alert in situations of danger, such as during a transaction with an unfamiliar (stranger) party. Once activated, the application computes the user's geolocation, utilizing their latitude and longitude, and transmits an alert to nearby users.
+a. **Sensor Feature:** We implemented a functionality of help alerts to protect our community and enhance the use of our platform. This works in the following way: Upon obtaining permission to access the user's location, a "Send HELP" button becomes available at the bottom of the ProfileView. Users can activate this alert in situations of danger, such as during a transaction with an unfamiliar (stranger) party. Once activated, the application computes the user's geolocation, utilizing their latitude and longitude, and transmits an alert to nearby users.
 
 b. **Tailored Recommendations Feature:** On the home page, there's an option where users can view the product recommendations (in grid-form visualization) the platform has for them, based on their profile (degree and semester). This answers the BQ type 2 (Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester?)
 
@@ -124,4 +124,14 @@ f. **External Services (backend connection) Features**: Besides authentication (
 
 ### Android Features
 
+a. **Sensor Feature:** We used the phone camera to achieve this feature, and we used it in the New Post View, to allow he users to take a photo of the product they want to sell, so this is an important feature to our users. The image obtained will be send in the post request in a text that are the bytes that build the image.
+
+b. **Tailored Recommendations (Type 2 Question Feature):** We implemented the same of iOS, but in Android with Flutter.
+
+c. **Context aware feature:** The use of camera in the New Post View can be considered also as a Context aware feature because it can take photos from the real life, so technically it scans the context of the user and ables him to upload a photo of her/his product to sell.
+
+d. **Smart Feature:* We implemented the same of iOS, but in Android with Flutter.
+
 e. **Authentication function:** We consider a sign up where we ask the new user their name, username, cell phone number, email, password, their career, and to accept the terms and conditions, thus making a Post to the back with the information of the new user, so that when you go to the Login you can use the credentials by doing a Get to the back bringing the users who are registered, additionally we save all the user information except for the password in the local storage for in in the future make requests to the back in a more effective way to finally make a Post but with the credentials created previously to enter the application
+
+f. **External Services (backend connection) Features**: We have implemented a view to show the products in a grid, and to retrieve and show the products, we used the Get Products request in the Home View. Also we implemented a List View with Cards to display the publications or posts from the user with the getPostUser request to retrieve the user posts. Since they are requests, we communicate to the backend with HTTP.
