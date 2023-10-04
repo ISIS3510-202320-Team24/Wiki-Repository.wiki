@@ -135,3 +135,7 @@ d. **Smart Feature:** We implemented the same of iOS, but in Android with Flutte
 e. **Authentication function:** We consider a sign up where we ask the new user their name, username, cell phone number, email, password, their career, and to accept the terms and conditions, thus making a Post to the back with the information of the new user, so that when you go to the Login you can use the credentials by doing a Get to the back bringing the users who are registered, additionally we save all the user information except for the password in the local storage for in in the future make requests to the back in a more effective way to finally make a Post but with the credentials created previously to enter the application
 
 f. **External Services (backend connection) Features**: We have implemented a view to show the products in a grid, and to retrieve and show the products, we used the Get Products request in the Home View. Also we implemented a List View with Cards to display the publications or posts from the user with the getPostUser request to retrieve the user posts. Since they are requests, we communicate to the backend with HTTP.
+
+## 8. Ethics Video
+
+[Ethics Video](https://drive.google.com/file/d/18YUj2HiKwku9jDa7WaCBuAfuI_jQWYdv/view?usp=drive_link)
