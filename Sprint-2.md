@@ -130,7 +130,7 @@ b. **Tailored Recommendations (Type 2 Question Feature):** We implemented the sa
 
 c. **Context aware feature:** The use of camera in the New Post View can be considered also as a Context aware feature because it can take photos from the real life, so technically it scans the context of the user and ables him to upload a photo of her/his product to sell.
 
-d. **Smart Feature:* We implemented the same of iOS, but in Android with Flutter.
+d. **Smart Feature:** We implemented the same of iOS, but in Android with Flutter.
 
 e. **Authentication function:** We consider a sign up where we ask the new user their name, username, cell phone number, email, password, their career, and to accept the terms and conditions, thus making a Post to the back with the information of the new user, so that when you go to the Login you can use the credentials by doing a Get to the back bringing the users who are registered, additionally we save all the user information except for the password in the local storage for in in the future make requests to the back in a more effective way to finally make a Post but with the credentials created previously to enter the application
 
