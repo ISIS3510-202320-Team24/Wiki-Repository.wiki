@@ -42,12 +42,19 @@ Unishop adopts a "Client-Server" architectural style to accommodate multiple dev
 #### Swift Client
 ![ios drawio-2](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/b62b2d1e-b370-467d-9b4a-526835161691)
 
-The Swift client leverages the Model-View-Controller (MVC) architectural pattern for separation of concerns, ensuring modularity and testability.
+The Swift client leverages the Model-View-Controller (MVC) architectural pattern for the separation of concerns, ensuring modularity and testability.
 
-Design Patterns and Tactics used in the app:
+Design and architectural Patterns and Tactics used in the app:
+
+Design Patterns:
+- Observer Pattern: Utilized to observe the alert service, providing real-time support in case an alert has been emitted.
 - Singleton Pattern: Utilized for managing REST endpoints to maintain a single point of control.
+- DAO Pattern: Utilized for model data in object to access it among the code.
 - Repository Pattern: Organizes data access and encapsulates database interactions, promoting code reusability.
-- MVVM (Model-View-ViewModel) Pattern: Enhances the separation of UI logic and business logic.
+
+Architectural Patterns:
+- MVVM (Model-View-View-Model) Pattern: Enhances the separation of UI logic and business logic.
+- MVC Pattern: Enhances the separation of UI logic and business logic, among the final view and the controllers to retrieve info that will be displayed.
 - Dependency Injection: Promotes flexibility and testability by allowing components to be easily replaced or modified.
 
 #### Flutter Client
