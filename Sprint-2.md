@@ -10,11 +10,12 @@
 
 1. What are the most common features in competitor apps that our platform lacks?
 
+2. Which app feature has the lowest engagement among users?
+
 ### Type 4 - Benefits from data
 
 1.  Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?
 
-2.  What are the demographics of our most active users taht can be targeted for affiliate marketing partnerships?
 
 ## 2. Analytics pipeline (AP)
 
