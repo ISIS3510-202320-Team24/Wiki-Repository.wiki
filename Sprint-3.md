@@ -10,8 +10,8 @@
 - **Authentication** : This feature allows users to securely log in to the marketplace app using their credentials, such as a username and password.
 - **Registration** :  Users can create a new account on the platform by providing their personal information.
 - **List All products** Users can browse and view a comprehensive list of all the products available for sale on the marketplace.
-- ** Show recommended products** : The app provides personalized recommendations based on a user's preferences and past activity, helping them discover products they might be interested in.
-- ** Show bargain**s : This feature displays products with discounted prices, special offers, or deals to attract users looking for cost-effective options
+- ** Show recommended products ** : The app provides personalized recommendations based on a user's preferences and past activity, helping them discover products they might be interested in.
+- ** Show bargains** : This feature displays products with discounted prices, special offers, or deals to attract users looking for cost-effective options
 - **List of favorite products** :  Users can save and manage a list of their favorite products for quick access and future reference.
 - **Filter products by name** : Users can search for specific products by entering keywords or filtering the products by name to quickly find what they are looking for.
 - **Refresh posts** : This function allows users to manually refresh the product listings or posts to see the most up-to-date content.
