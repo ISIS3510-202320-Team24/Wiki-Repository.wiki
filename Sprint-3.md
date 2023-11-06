@@ -51,7 +51,7 @@ f. **External Services (backend connection) Features**: We have implemented a vi
 
 2. Over the past quarter, how often has the "Listing Feature" for academic materials been utilized compared to previous quarters?
 
-### Type 5 or *
+#### Type 5 or * 
 
 1. Considering our primary revenue is from transaction fees, are there certain times of the year (e.g., semester starts, exam periods) when transaction volumes peak?
 
