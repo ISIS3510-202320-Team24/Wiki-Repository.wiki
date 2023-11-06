@@ -71,6 +71,8 @@
 1. Considering our primary revenue is from transaction fees, are there certain times of the year (e.g., semester starts, exam periods) when transaction volumes peak?
 
 ### c. Android Eventual Connectivity strategies.
+1. la vista de login mostrara una alerta al hacer click en el boton de login comunicandole al usuario que no tiene wifi ni datos moviles y no podra acceder a la vista de home. Esta estrategia evita hacer llamadas al backend cuando no haya internet.
+2. the sign up view will show an alert when clicking on the login button informing the user that he has no wifi or mobile data and will not be able to access the home view. This strategy avoids making calls to the backend when there is no internet.
 ### c. iOS Eventual Connectivity strategies.
 A class called NetworkManager was created that is used to check if the Internet connection is available
 NetworkManager is a Singleton class, which means that there can only be one instance of this class in the entire application. It is achieved by declaring a static shared property and a private init() constructor to prevent multiple instances from being created.
