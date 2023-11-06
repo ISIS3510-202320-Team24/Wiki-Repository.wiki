@@ -1,12 +1,9 @@
 # Sprint 3 - Deliverable
 
-## 1. BQs
 
-### Type 3 - Features Analysis
 
-1. What is the predominant time interval during which users tend to create and post product listings most frequently?
 
-## 2. List of implemented functionalities and design detail that were implemented for this sprint.
+## List of implemented functionalities and design detail that were implemented for this sprint.
 
 ### a. iOS Features
 
@@ -35,6 +32,26 @@ d. **Smart Feature:** We implemented the same of iOS, but in Android with Flutte
 e. **Authentication function:** We consider a sign up where we ask the new user their name, username, cell phone number, email, password, their career, and to accept the terms and conditions, thus making a Post to the back with the information of the new user, so that when you go to the Login you can use the credentials by doing a Get to the back bringing the users who are registered, additionally we save all the user information except for the password in the local storage for in in the future make requests to the back in a more effective way to finally make a Post but with the credentials created previously to enter the application
 
 f. **External Services (backend connection) Features**: We have implemented a view to show the products in a grid, and to retrieve and show the products, we used the Get Products request in the Home View. Also we implemented a List View with Cards to display the publications or posts from the user with the getPostUser request to retrieve the user posts. Since they are requests, we communicate to the backend with HTTP.
+### b. Android BQs
+#### Type 3 - Features Analysis
+
+1. What is the predominant time interval during which users tend to create and post product listings most frequently?
+
+#### Type 5 or * 
+ 
+1. What are the most and less favorite products of the users? Type 5 or *
+
+### b. iOS BQs
+
+### Type 4
+
+1. Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships?
+
+2. Over the past quarter, how often has the "Listing Feature" for academic materials been utilized compared to previous quarters?
+
+###Type 5 or *
+
+1. Considering our primary revenue is from transaction fees, are there certain times of the year (e.g., semester starts, exam periods) when transaction volumes peak?
 
 ### c. Android Eventual Connectivity strategies.
 ### c. iOS Eventual Connectivity strategies.
