@@ -7,44 +7,46 @@
 
 ### a. iOS Features
 
-1. Authentication
-2. List All products
-3. Show recommended products
-4. Show bargains.
-5. List of favorite products
-6. Filter products by name
-7. Refresh posts
-8. Add to favorites
-9. Set post as sold or unsold.
-10. Delete an own post.
-11. List of own posts
-12. Remove a post from favorites.
-13. Create a post.
-14. Add photos from camera roll or take a new photo from camera.
-15. Send an alert to all users with my location.
-16. Log out.
-17. Recognize Internet's connection of an user.
-18. Save posts locally.
+- *Authentication* 
+- Registration
+- List All products
+- Show recommended products
+- Show bargains.
+- List of favorite products
+- Filter products by name
+- Refresh posts
+- Add to favorites
+- Set post as sold or unsold.
+- Delete an own post.
+- List of own posts
+- Remove a post from favorites.
+- Create a post.
+- Add photos from camera roll or take a new photo from camera.
+- Send an alert to all users with my location.
+- Log out.
+- Recognize Internet's connection of an user.
+- Save posts locally.
 
 
 ### a. Android Features
 
-1. Authentication
-2. List All products
-3. Show recommended products
-4. Show bargains.
-5. List of favorite products
-6. Refresh posts
-7. Add to favorites
-8. List of own posts
-9. Remove a post from favorites.
-10. Create a post.
-11. Add photos from camera roll or take a new photo from camera.
-12. Send an alert to all users with my location.
-13. Log out.
-15. Recognize Internet's connection of an user.
-16. Save posts locally.
-17. Like option to the posts
+- Authentication
+- Registration
+- List All products
+- Show recommended products
+- Show bargains.
+- List of favorite products
+- Refresh posts
+- Add to favorites
+- List of own posts
+- Remove a post from favorites.
+- Create a post.
+- Add photos from camera roll or take a new photo from camera.
+- Send an alert to all users with my location.
+- Log out.
+- Recognize Internet's connection of an user.
+- Save posts locally.
+- Like option to the posts
 
 ### b. Android BQs
 
