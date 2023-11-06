@@ -7,7 +7,7 @@
 
 ### a. iOS Features
 
-1. Authtentication
+1. Authentication
 2. List All products
 3. Show recommended products
 4. Show bargains.
@@ -29,7 +29,7 @@
 
 ### a. Android Features
 
-1. Authtentication
+1. Authentication
 2. List All products
 3. Show recommended products
 4. Show bargains.
