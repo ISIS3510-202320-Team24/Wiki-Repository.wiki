@@ -7,9 +7,9 @@
 
 ### a. iOS Features
 
-- *Authentication* 
-- Registration
-- List All products
+- **Authentication** : This feature allows users to securely log in to the marketplace app using their credentials, such as a username and password.
+- **Registration** :  Users can create a new account on the platform by providing their personal information.
+- **List All products** Users can browse and view a comprehensive list of all the products available for sale on the marketplace.
 - Show recommended products
 - Show bargains.
 - List of favorite products
