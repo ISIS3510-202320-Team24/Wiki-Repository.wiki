@@ -72,9 +72,19 @@
 
 ### c. Android Eventual Connectivity strategies.
 ### c. iOS Eventual Connectivity strategies.
+A class called NetworkManager was created that is used to check if the Internet connection is available
+NetworkManager is a Singleton class, which means that there can only be one instance of this class in the entire application. It is achieved by declaring a static shared property and a private init() constructor to prevent multiple instances from being created.
+
+The isInternetAvailable() method is a function that performs Internet connection verification. SCNetworkReachability is used here to determine if a connection is available.
+
+In the isInternetAvailable() method, a sockaddr_in structure is created that is used to represent a network address in the Internet Protocol version 4 (IPv4) format.
+The function checks the flags that are obtained from SCNetworkReachabilityGetFlags. If the .reachable flag is present and the .connectionRequired flag is not present, an Internet connection is considered available.
 ### d. Android Local Storage Strategy
 ### d. iOS Local Storage Strategy
+Our local storage is mainly used for save personal data from the user once logged in, this work as a session storage as well, also allow us to save information dynamically and don’t be worry about the expire of the session only when a user logged out the information will be deleted it, also in this we handle some caching using this as a temporary or cached memory 
 ### e. Android multi-threading Strategy
 ### e. iOS multi-threading Strategy
+In multithreading we have mainly two threads to execute actions the main thread which is the one running the app indeed fetches all in real time and excecute all the actions in real time, and we have other thread in background that one is responsible for create a lot of threads that executes actions like delete all favorites post, delete one favorite post, among others, those are threads that don’t affect the use of the app and allow us to don’t block by any chance the app, also we use the background for render images due some of them are large size and we don’t want to block the app to do that
 ### f. Android Caching Strategy
 ### f. iOS Caching Strategy
+We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db
