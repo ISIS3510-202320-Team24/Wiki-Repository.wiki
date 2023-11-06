@@ -10,22 +10,22 @@
 - **Authentication** : This feature allows users to securely log in to the marketplace app using their credentials, such as a username and password.
 - **Registration** :  Users can create a new account on the platform by providing their personal information.
 - **List All products** Users can browse and view a comprehensive list of all the products available for sale on the marketplace.
-- Show recommended products
-- Show bargains.
-- List of favorite products
-- Filter products by name
-- Refresh posts
-- Add to favorites
-- Set post as sold or unsold.
-- Delete an own post.
-- List of own posts
-- Remove a post from favorites.
-- Create a post.
-- Add photos from camera roll or take a new photo from camera.
-- Send an alert to all users with my location.
-- Log out.
-- Recognize Internet's connection of an user.
-- Save posts locally.
+- ** Show recommended products** : The app provides personalized recommendations based on a user's preferences and past activity, helping them discover products they might be interested in.
+- ** Show bargain**s : This feature displays products with discounted prices, special offers, or deals to attract users looking for cost-effective options
+- **List of favorite products** :  Users can save and manage a list of their favorite products for quick access and future reference.
+- **Filter products by name** : Users can search for specific products by entering keywords or filtering the products by name to quickly find what they are looking for.
+- **Refresh posts** : This function allows users to manually refresh the product listings or posts to see the most up-to-date content.
+- **Add to favorites** :  Users can add products they like to their list of favorites for easy access and tracking.
+- **Set post as sold or unsold** : Sellers can mark their listed products as sold when they are no longer available, or as unsold when they are still available for purchase.
+- **Delete an own post** : Sellers can remove their own product listings from the marketplace when they are no longer interested in selling the item.
+- **List of own posts** : Sellers can view a list of the products they have posted for sale on the platform.
+- **Remove a post from favorites** :  Users can remove products from their list of favorites if they are no longer interested in them.
+- **Create a post** : Sellers can create new product listings with details such as title, description, price, and images.
+- **Add photos from camera roll or take a new photo from camera** : When creating a post, users can upload images of the product from their device's camera roll or take new photos using the app's camera feature.
+- **Send an alert to all users with my location** : Users notify all users about its location in any emergency case.
+- **Log out** :  sers can log out of their accounts to protect their privacy and account security.
+- **Recognize Internet's connection of an user** :The app can detect and display the user's current internet connection status, indicating whether they are connected to the internet or offline.
+- **Save posts locally** :  Users can save posts or product listings locally on their device for offline access or viewing when they have limited or no internet connectivity.
 
 
 ### a. Android Features
