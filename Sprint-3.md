@@ -86,7 +86,7 @@
 
 4. The new posts screen will display a snackbar indicating that there is no connection and also showing that the user can fill the form to save the data locally as cache, and then when there is internet a post can be uploaded to the backend.
 
-![WhatsApp Image 2023-11-06 at 7 07 04 PM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/86f993cb-512c-4674-a01a-35eed5199e64)
+![WhatsApp Image 2023-11-06 at 7 07 04 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/1060a962-3191-4314-9933-e2f8a8a9046c)
 
 
 5. The home page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
