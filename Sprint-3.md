@@ -81,8 +81,9 @@
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM (2)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/b80ebbe4-692d-44ff-9c3a-eabc35a4699f)
 7. The Bargains page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/bf06082a-0050-4e9e-9c0d-8ee873a9ab5f)
-8. The Recommended page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no interne.
+8. The Recommended page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3a956063-7575-4cb3-947f-20c6845cf6e6)
+
 ### c. iOS Eventual Connectivity strategies.
 A class called NetworkManager was created that is used to check if the Internet connection is available
 NetworkManager is a Singleton class, which means that there can only be one instance of this class in the entire application. It is achieved by declaring a static shared property and a private init() constructor to prevent multiple instances from being created.
