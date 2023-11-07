@@ -95,6 +95,14 @@ NetworkManager is a Singleton class, which means that there can only be one inst
 
 The isInternetAvailable() method is a function that performs Internet connection verification. SCNetworkReachability is used here to determine if a connection is available.
 
+Scenarios:
+
+1. The homePage tells the user when there is internet connection, nevertheless, it keeps the data there so the user can use it offline.
+https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/c03db402-f0ca-4c8c-9cc4-7c041c411d94
+
+2. The login won't be impossible to do without connection, once is tried it will show a non-generic message to the user. 
+https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3a0aa411-d4d9-4c3e-8e2d-54eb562c388a
+
 In the isInternetAvailable() method, a sockaddr_in structure is created that is used to represent a network address in the Internet Protocol version 4 (IPv4) format.
 The function checks the flags that are obtained from SCNetworkReachabilityGetFlags. If the .reachable flag is present and the .connectionRequired flag is not present, an Internet connection is considered available.
 ### d. Android Local Storage Strategy
