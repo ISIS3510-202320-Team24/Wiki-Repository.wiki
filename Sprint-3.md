@@ -72,9 +72,23 @@
 
 ### c. Android Eventual Connectivity strategies.
 1. The login view will show an alert when clicking on the login button informing the user that he has no wifi or mobile data and will not be able to access the home view. This strategy avoids making calls to the backend when there is no internet.
+
+![WhatsApp Image 2023-11-06 at 6 52 30 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/d97eee9e-46e3-4a01-a062-9e47ca5d528d)
+
 2. The sign up view will show an alert when clicking on the login button informing the user that he has no wifi or mobile data and will not be able to access the home view. This strategy avoids making calls to the backend when there is no internet.
-3.The user posts will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet
-4. The new posts screen will display a snackbar indicating that there is no connection and also showing that the user can fill the form to save the data locally as cache, and then when there is internet a post can be uploaded to the backend
+
+![WhatsApp Image 2023-11-06 at 6 53 56 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/80862e39-0619-438e-b19f-997d1bf5f0b4)
+
+3.The user posts will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
+
+![WhatsApp Image 2023-11-06 at 7 07 05 PM (3)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/2f8bdb1c-13f2-4450-873b-bb1946ff6b08)
+
+
+4. The new posts screen will display a snackbar indicating that there is no connection and also showing that the user can fill the form to save the data locally as cache, and then when there is internet a post can be uploaded to the backend.
+
+![WhatsApp Image 2023-11-06 at 7 07 04 PM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/86f993cb-512c-4674-a01a-35eed5199e64)
+
+
 5. The home page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
 
 ![WhatsApp Image 2023-11-06 at 7 07 06 PM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/281d4f01-a5d0-4c4a-b95f-d22aa110d951)
