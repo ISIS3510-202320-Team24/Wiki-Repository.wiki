@@ -43,12 +43,16 @@
 - **Create a post** : Sellers can create new product listings with details such as title, description, price, and images.
 - **Add photos from camera roll or take a new photo from camera** : When creating a post, users can upload images of the product from their device's camera roll or take new photos using the app's camera feature.
 - **Send an alert to all users with my location** : Users notify all users about its location in any emergency case.
-- **Log out** :  sers can log out of their accounts to protect their privacy and account security.
+- **Log out** :  Users can log out of their accounts to protect their privacy and account security.
 - **Recognize Internet's connection of an user** :The app can detect and display the user's current internet connection status, indicating whether they are connected to the internet or offline.
 - **Save posts locally** :  Users can save posts or product listings locally on their device for offline access or viewing when they have limited or no internet connectivity.
 - **Like option to the posts** : Users are able to like a post. Once liked it is added to favorites, but the number of likes will display the most wanted items.
 
 ### b. Android BQs
+
+#### Type 2 - Direct user experience improvement
+
+1. According to the help alerts sent by users, which are the most unsafe places to buy or sell goods?
 
 #### Type 3 - Features Analysis
 
@@ -56,7 +60,7 @@
 
 #### Type 5 or * 
  
-1. What are the most and less favorite products of the users? Type 5 or *
+1. What are the most and less favorite products of the users?
 
 ### b. iOS BQs
 
@@ -96,9 +100,11 @@
 6. The Favorites page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
 
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM (2)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/b80ebbe4-692d-44ff-9c3a-eabc35a4699f)
+
 7. The Bargains page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
 
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/bf06082a-0050-4e9e-9c0d-8ee873a9ab5f)
+
 8. The Recommended page will show in the screen that there is no connection when detects the phone does not have internet  and will show the user post when there is connectiviy, and this strategy will avoid send requests to the backend when there is no internet.
 
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3a956063-7575-4cb3-947f-20c6845cf6e6)
@@ -120,11 +126,14 @@ https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3a0aa4
 In the isInternetAvailable() method, a sockaddr_in structure is created that is used to represent a network address in the Internet Protocol version 4 (IPv4) format.
 The function checks the flags that are obtained from SCNetworkReachabilityGetFlags. If the .reachable flag is present and the .connectionRequired flag is not present, an Internet connection is considered available.
 ### d. Android Local Storage Strategy
+The images of the products taken with the camera, are saved locally in the phone with the use of Image Gallery Saver and the requesting of storage permissions.
 ### d. iOS Local Storage Strategy
 Our local storage is mainly used for save personal data from the user once logged in, this work as a session storage as well, also allow us to save information dynamically and don’t be worry about the expire of the session only when a user logged out the information will be deleted it, also in this we handle some caching using this as a temporary or cached memory 
 ### e. Android multi-threading Strategy
+The multithreading strategy is the use of the Future type with async and await usually in the Model files, specifically in the DAO, Repository and Controller folders.
 ### e. iOS multi-threading Strategy
 In multithreading we have mainly two threads to execute actions the main thread which is the one running the app indeed fetches all in real time and excecute all the actions in real time, and we have other thread in background that one is responsible for create a lot of threads that executes actions like delete all favorites post, delete one favorite post, among others, those are threads that don’t affect the use of the app and allow us to don’t block by any chance the app, also we use the background for render images due some of them are large size and we don’t want to block the app to do that
 ### f. Android Caching Strategy
+With the use of the dependency called Cache Manager, we save the form data locally in the cache  when there is no internet, and we save it in the device until the form data can uploaded to the backend, and after that the cache is removed.
 ### f. iOS Caching Strategy
 We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db
