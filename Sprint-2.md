@@ -19,7 +19,8 @@
 
 ## 2. Analytics pipeline (AP)
 
-![Historical timeline](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/8a793fcc-508c-466f-9418-31c8f9b8447c)
+![WhatsApp Image 2023-11-08 at 10 36 58 AM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/53950971/4706f433-5daa-45e1-934b-8295270fcf93)
+
 To read it, we strongly suggest to open the image in a new tab
 
 ## 3. Architecture of Unshod
