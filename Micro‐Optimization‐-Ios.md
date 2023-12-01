@@ -1,0 +1,83 @@
+1. Avoid Force Unwrapping:
+* Before Optimization:
+	var lastAlertDescription: String {
+	    guard let lastAlert = hViewModel.alerts.last else { return "" }
+		  return """
+		         User: \(lastAlert.user.name) (\(lastAlert.user.username))
+		         Latitude: \(lastAlert.latitude)
+		         Longitude: \(lastAlert.longitude)
+		         """
+		    }
+<img width="1396" alt="unwrapping before" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/7d57555a-ba2e-46d4-b63e-f16f12378e8a">
+
+* Optimization:
+ var lastAlertDescription: String {
+     if let lastAlert = hViewModel.alerts.last {
+        return """
+              User: \(lastAlert.user.name) (\(lastAlert.user.username))
+              Latitude: \(lastAlert.latitude)
+              Longitude: \(lastAlert.longitude)
+            """
+        }
+        return ""
+    }
+
+* Justification:
+Force unwrapping optionals (!) can lead to runtime crashes if the value is nil. By using optional binding, we eliminate the risk of crashes and make the code more robust.
+		
+This optimization is particularly important for production code, where robust error handling is crucial to prevent unexpected app crashes.
+		
+* After Optimization:
+![Uploading unwrapping after.png…]()
+
+
+2. Avoid Redundant Array Creation:
+* Before Optimization:
+
+* Optimization:
+
+* Justification:
+Creating a new array unnecessarily consumes memory and introduces additional overhead. By using the filter method directly on the original array, we can reduce memory allocation and potentially improve performance.
+
+This optimization is beneficial in scenarios where memory usage and performance are critical factors, such as when dealing with large datasets. 
+
+* After Optimization:
+	
+
+3. Combine Similar Color Instances:
+* Before Optimization:
+
+* Optimization:
+
+* Justification:
+Creating multiple instances of similar colors can lead to unnecessary memory usage. By reusing color instances, we reduce memory overhead and potentially improve rendering efficiency.
+
+This optimization is particularly relevant in situations where colors are reused across different parts of the UI, leading to a more memory-efficient design.
+
+* After Optimization:
+
+
+4. Profile the existing onChange block to understand the time and resources consumed by redundant operations.
+*Before Optimization:
+
+* Optimization:
+
+* Justification:
+Redundant operations in the onChange block can lead to unnecessary function calls and increased processing time. Simplifying conditions and avoiding redundant calls can improve the overall responsiveness of the app.
+
+This optimization is important for maintaining efficient event handling and ensuring that actions are triggered only when necessary.
+
+* After Optimization:
+		
+
+5. Reuse SwiftUI Views:
+*Before Optimization:
+
+*Optimization:
+
+* Justification:
+Creating a new instance of ProductCardView for each item in the ForEach loop may introduce unnecessary overhead, especially if the content is static or changes infrequently. Reusing views can improve rendering efficiency and reduce memory usage.
+
+This optimization is valuable in scenarios where the view content remains constant for multiple instances, leading to a more efficient use of system resources.
+
+*After Optimization:
