@@ -11,6 +11,8 @@
 <img width="1396" alt="unwrapping before" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/7d57555a-ba2e-46d4-b63e-f16f12378e8a">
 
 * Optimization:
+
+
  var lastAlertDescription: String {
      if let lastAlert = hViewModel.alerts.last {
         return """
@@ -28,7 +30,7 @@ Force unwrapping optionals (!) can lead to runtime crashes if the value is nil. 
 This optimization is particularly important for production code, where robust error handling is crucial to prevent unexpected app crashes.
 		
 * After Optimization:
-![Uploading unwrapping after.png…]()
+<img width="1396" alt="unwrapping after" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/1ec7ca5a-2cc1-4e23-86f1-cac34c60df27">
 
 
 2. Avoid Redundant Array Creation:
