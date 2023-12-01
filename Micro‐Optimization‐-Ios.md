@@ -32,11 +32,15 @@ This optimization is particularly important for production code, where robust er
 * After Optimization:
 <img width="1396" alt="unwrapping after" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/1ec7ca5a-2cc1-4e23-86f1-cac34c60df27">
 
+as you see the consumption of cpu reduces drastically.
+
 
 2. Avoid Redundant Array Creation:
 * Before Optimization:
 
+
 * Optimization:
+
 
 * Justification:
 Creating a new array unnecessarily consumes memory and introduces additional overhead. By using the filter method directly on the original array, we can reduce memory allocation and potentially improve performance.
@@ -44,6 +48,7 @@ Creating a new array unnecessarily consumes memory and introduces additional ove
 This optimization is beneficial in scenarios where memory usage and performance are critical factors, such as when dealing with large datasets. 
 
 * After Optimization:
+
 	
 
 3. Combine Similar Color Instances:
