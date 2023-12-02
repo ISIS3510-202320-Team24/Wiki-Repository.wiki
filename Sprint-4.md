@@ -1,6 +1,10 @@
 # Sprint 4 - Deliverable
 
+- Revenue model:
+The revenue model of our app is supported by several sources. First, we implement transaction fees, where we charge a small fee for each successful exchange or sale of academic material on the platform. In addition, we offer the option of voluntary donations from users who wish to support the sustainability and ongoing maintenance of the platform. We also engage in affiliate marketing by partnering with relevant bookstores, publishers and other businesses, earning commission on sales generated through affiliate links or promotional campaigns. Finally, we provide users with the ability to feature their listings through featured listing fees, giving them greater visibility on the platform and increasing the chances of successful trading.
 
+- Value proposal:
+Our mobile application offers a multifaceted value proposition to both students and educational institutions. Firstly, we prioritize efficient resource sharing, streamlining the process of accessing and sharing academic materials, ultimately making it effortless for students to locate and utilize the resources crucial for their coursework. This not only saves them valuable time but also contributes to substantial cost savings as users can acquire these materials at a fraction of the cost of purchasing new ones, a particularly attractive feature for financially conscious students. Furthermore, our platform champions sustainability by promoting the reuse of academic materials, thereby reducing waste and aligning with the environmental efforts of educational institutions. Additionally, unlike the disorganized nature of social media groups and fragmented online resources, our application provides a well-organized and dependable platform dedicated to academic resource sharing, ensuring a trustworthy and efficient experience. It also fosters a sense of community, allowing users to connect with peers, educators, and institutions, enriching the overall educational experience. Lastly, for institutions and publishers, our platform offers the valuable opportunity to gain insights into student resource preferences and market trends, empowering them to make informed decisions and better cater to their target audience.
 
 
 ## List of implemented functionalities and design detail that were implemented for this sprint.
@@ -29,6 +33,51 @@
 - **Contact seller**: Users can contact the person who is selling the product, they can call the seller. ( Sprint 4 )
 - **Products solds**: Users can see the products that they sold. ( Sprint 4 )
 - **Check code and list**: We check all the principal views to make micro-optimizations. This only affected at the end the performance.( Sprint 4 )
+Justification:
+- Authentication and Registration (Sprint 2): These features provide a secure and convenient way for users to access the platform. They create a sense of trust and reliability, which is crucial for an app that deals with academic materials and transactions.
+
+- List All Products (Sprint 2): Offering a comprehensive list of academic materials for sale ensures that students can easily find the resources they need. This aligns with the value of efficient resource sharing and cost savings.
+
+- Show Recommended Products (Sprint 2): Personalized recommendations enhance the user experience by helping students discover relevant materials quickly. It aligns with the value of streamlining access to academic resources.
+
+- Show Bargains (Sprint 2): Highlighting discounted products appeals to cost-conscious students, reinforcing the value of substantial cost savings.
+
+- List of Favorite Products (Sprint 3): Allowing users to save their favorite products simplifies the process of revisiting and purchasing materials they find valuable. It fosters a sense of community and engagement.
+
+- Filter Products by Name (Sprint 2): The search functionality streamlines the process of finding specific materials, which is essential for efficient resource sharing.
+
+- Refresh Posts (Sprint 3): Keeping product listings up-to-date ensures that students always have access to the latest offerings, aligning with the value of timely and relevant resources.
+
+- Add to Favorites (Sprint 3): This feature enhances user engagement and loyalty by allowing them to curate a personalized list of valuable materials.
+
+- Set Post as Sold or Unsold (Sprint 4): For sellers, this feature adds convenience and ensures that listings accurately reflect the availability of materials, contributing to a trustworthy and efficient experience.
+
+- Delete Own Post (Sprint 3): This functionality empowers sellers to manage their listings, improving the overall quality and relevance of available materials.
+
+- List of Own Posts (Sprint 3): Sellers can easily track their listed products, making it easier to manage their academic materials.
+
+- Remove a Post from Favorites (Sprint 3): Users have control over their favorite lists, allowing them to maintain a curated collection of resources they find valuable.
+
+- Create a Post (Sprint 2): Sellers can effortlessly list their academic materials, aligning with the value proposition of efficient resource sharing and sustainability.
+
+- Add Photos from Camera Roll or Take a New Photo from Camera (Sprint 1): This feature simplifies the process of uploading product images, contributing to efficient and effective listings.
+
+- Send an Alert to All Users with My Location (Sprint 2): While not directly related to academic materials, this feature adds a layer of safety and community to the app, fostering user trust and engagement.
+
+- Log Out (Sprint 4): User account security and privacy are paramount, and this feature ensures that users can protect their information.
+
+- Recognize Internet Connection of a User (Sprint 3): Providing information on the user's internet connection status enhances user experience by managing expectations regarding app functionality.
+
+- Save Posts Locally (Sprint 3): This feature ensures that users can access previously viewed posts, even when offline, supporting the value of efficient resource sharing.
+
+- Contact Seller (Sprint 4): Enabling direct communication with sellers enhances the overall experience by facilitating transactions and information sharing.
+
+- Products Sold (Sprint 4): Users can track their successful transactions, reinforcing the value of the platform in facilitating academic material exchanges.
+
+- Check Code and List (Sprint 4): Micro-optimizations improve app performance, contributing to a smoother and more reliable user experience.
+
+## Data pipeline
+![WhatsApp Image 2023-11-08 at 10 36 58 AM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/53950971/4706f433-5daa-45e1-934b-8295270fcf93)
 
 ### a. Android Features
 
@@ -124,4 +173,5 @@ With the use of the dependency called Cache Manager, we save the form data local
 ### f. iOS Caching Strategy
 We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db.
 ### g. [Micro-optimization Ios](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro%E2%80%90Optimization%E2%80%90-Ios)
-## h. Ethics Video
+
+### h. Ethics Video
