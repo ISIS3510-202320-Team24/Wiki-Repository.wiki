@@ -33,7 +33,8 @@ Our mobile application offers a multifaceted value proposition to both students 
 - **Contact seller**: Users can contact the person who is selling the product, they can call the seller. ( Sprint 4 )
 - **Products solds**: Users can see the products that they sold. ( Sprint 4 )
 - **Check code and list**: We check all the principal views to make micro-optimizations. This only affected at the end the performance.( Sprint 4 )
-Justification:
+
+##Justification:
 - Authentication and Registration (Sprint 2): These features provide a secure and convenient way for users to access the platform. They create a sense of trust and reliability, which is crucial for an app that deals with academic materials and transactions.
 
 - List All Products (Sprint 2): Offering a comprehensive list of academic materials for sale ensures that students can easily find the resources they need. This aligns with the value of efficient resource sharing and cost savings.
