@@ -30,3 +30,5 @@
 ### [Sprint 3 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Sprint-3)
 
 ## Sprint 4
+
+### [Sprint 4 Deliverable](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Sprint-4)
