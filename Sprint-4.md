@@ -177,3 +177,7 @@ We use local storage as a cache using time presets, something like a database or
 ### g. [Micro-optimization Ios](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro%E2%80%90Optimization%E2%80%90-Ios)
 
 ### h. Ethics Video
+
+
+https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/78043167/efd5e9fe-3077-421f-9ebe-1d011434d3a4
+
