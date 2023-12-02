@@ -53,13 +53,13 @@
 #### Type 2
 
 
-1.Considering the frequency of user's interactions, are there specific time periods during the semester when they are most active on the platform?
+1. Considering the frequency of user's interactions, are there specific time periods during the semester when they are most active on the platform?
 
 
 #### Type 4 
 
-1.Based on the users sales, how much money unishop moves by allowing users to trade
-2.Are there peak transaction times during the academic year?
+1. Based on the users sales, how much money unishop moves by allowing users to trade
+2. Are there peak transaction times during the academic year?
 
 ### c. Android Eventual Connectivity strategies.
 1. The login view will show an alert when clicking on the login button informing the user that he has no wifi or mobile data and will not be able to access the home view. This strategy avoids making calls to the backend when there is no internet.
