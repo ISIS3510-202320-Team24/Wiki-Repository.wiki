@@ -113,4 +113,5 @@ This optimization is valuable in scenarios where the view content remains consta
 
 6. To keep in mind:
 
-to test these micro-optimizations we used the same phone, with no other apps open interfering, and the measures were taken at the same second from the inizialization.
+* to test these micro-optimizations we used the same phone, with no other apps open interfering, and the measures were taken at the same second from the inizialization.
+* for these test, we also allow to go directly to main page, without logging, due most of these micro-optimizations techniques were involved in the main page.
