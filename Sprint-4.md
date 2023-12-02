@@ -53,7 +53,7 @@
 #### Type 2
 
 
-1. Considering the frequency of user's interactions, are there specific time periods during the semester when they are most active on the platform?
+1.Considering the frequency of user's interactions, are there specific time periods during the semester when they are most active on the platform?
 
 
 #### Type 4 
