@@ -52,14 +52,13 @@
 
 #### Type 2
 
-
 1. Considering the frequency of user's interactions, are there specific time periods during the semester when they are most active on the platform?
-
 
 #### Type 4 
 
 1. Based on the users sales, how much money unishop moves by allowing users to trade
 2. Are there peak transaction times during the academic year?
+
 
 ### c. Android Eventual Connectivity strategies.
 1. The login view will show an alert when clicking on the login button informing the user that he has no wifi or mobile data and will not be able to access the home view. This strategy avoids making calls to the backend when there is no internet.
@@ -124,4 +123,5 @@ In multithreading we have mainly two threads to execute actions the main thread 
 With the use of the dependency called Cache Manager, we save the form data locally in the cache  when there is no internet, and we save it in the device until the form data can uploaded to the backend, and after that the cache is removed.
 ### f. iOS Caching Strategy
 We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db.
-## g. Ethics Video
+### g. [Micro-optimization Ios](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro%E2%80%90Optimization%E2%80%90-Ios)
+## h. Ethics Video
