@@ -37,10 +37,12 @@ as you see the consumption of cpu reduces drastically.
 
 2. Avoid Redundant Array Creation:
 * Before Optimization:
-
+<img width="867" alt="Screenshot 2023-12-01 at 6 53 10 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/b9860143-ea44-491d-bd45-908b47f5044b">
+<img width="1396" alt="Screenshot 2023-12-01 at 6 53 36 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/c8673ac0-1ca4-4ac0-b14a-b15def3c7729">
 
 * Optimization:
 
+<img width="1034" alt="Screenshot 2023-12-01 at 6 55 36 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/868b4531-bdc0-4ea7-ac07-cb094258e11a">
 
 * Justification:
 Creating a new array unnecessarily consumes memory and introduces additional overhead. By using the filter method directly on the original array, we can reduce memory allocation and potentially improve performance.
@@ -49,7 +51,9 @@ This optimization is beneficial in scenarios where memory usage and performance 
 
 * After Optimization:
 
-	
+<img width="1396" alt="Screenshot 2023-12-01 at 7 00 13 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/b71b9d10-ae97-47c1-89db-eb7f067a6ceb">
+
+it reduces the consumption after all.
 
 3. Combine Similar Color Instances:
 * Before Optimization:
