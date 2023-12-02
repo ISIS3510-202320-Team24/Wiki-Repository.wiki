@@ -25,6 +25,7 @@
     }
 
 * Justification:
+
 Force unwrapping optionals (!) can lead to runtime crashes if the value is nil. By using optional binding, we eliminate the risk of crashes and make the code more robust.
 		
 This optimization is particularly important for production code, where robust error handling is crucial to prevent unexpected app crashes.
@@ -45,6 +46,7 @@ as you see the consumption of cpu reduces drastically.
 <img width="1034" alt="Screenshot 2023-12-01 at 6 55 36 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/868b4531-bdc0-4ea7-ac07-cb094258e11a">
 
 * Justification:
+
 Creating a new array unnecessarily consumes memory and introduces additional overhead. By using the filter method directly on the original array, we can reduce memory allocation and potentially improve performance.
 
 This optimization is beneficial in scenarios where memory usage and performance are critical factors, such as when dealing with large datasets. 
@@ -53,12 +55,17 @@ This optimization is beneficial in scenarios where memory usage and performance 
 
 <img width="1396" alt="Screenshot 2023-12-01 at 7 00 13 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/b71b9d10-ae97-47c1-89db-eb7f067a6ceb">
 
-it reduces the consumption after all.
+it reduces the CPU consumption after all.
 
 3. Combine Similar Color Instances:
 * Before Optimization:
+<img width="535" alt="Screenshot 2023-12-01 at 7 05 10 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/a87f6fe2-66e0-445f-988d-6fd6eddbfede">
+<img width="1396" alt="Screenshot 2023-12-01 at 7 06 03 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/d762b004-5b9f-4cb3-9a67-2b148d94ff6c">
 
 * Optimization:
+<img width="617" alt="Screenshot 2023-12-01 at 7 06 25 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/f1910a7d-4e66-4e9e-9d62-d3b5becc36ac">
+
+<img width="373" alt="Screenshot 2023-12-01 at 7 07 41 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/077c4faa-1088-4fb4-a8c7-9e87cb8f9ad0">
 
 * Justification:
 Creating multiple instances of similar colors can lead to unnecessary memory usage. By reusing color instances, we reduce memory overhead and potentially improve rendering efficiency.
@@ -66,7 +73,9 @@ Creating multiple instances of similar colors can lead to unnecessary memory usa
 This optimization is particularly relevant in situations where colors are reused across different parts of the UI, leading to a more memory-efficient design.
 
 * After Optimization:
+<img width="1396" alt="Screenshot 2023-12-01 at 7 15 26 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/16d7dc32-c257-483e-8d08-1a60342deb09">
 
+as you may see the CpU consumption reduces drastically when doing these calls and we already create the colors, and we don't instanciate them every time.
 
 4. Profile the existing onChange block to understand the time and resources consumed by redundant operations.
 *Before Optimization:
@@ -92,3 +101,9 @@ Creating a new instance of ProductCardView for each item in the ForEach loop may
 This optimization is valuable in scenarios where the view content remains constant for multiple instances, leading to a more efficient use of system resources.
 
 *After Optimization:
+
+
+
+6. To keep in mind:
+
+to test these micro-optimizations we used the same phone, with no other apps open interfering, and the measures were taken at the same second from the inizialization.
