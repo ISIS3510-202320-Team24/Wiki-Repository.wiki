@@ -115,7 +115,7 @@ The function checks the flags that are obtained from SCNetworkReachabilityGetFla
 ### d. Android Local Storage Strategy
 The images of the products taken with the camera, are saved locally in the phone with the use of Image Gallery Saver and the requesting of storage permissions.
 ### d. iOS Local Storage Strategy
-Our local storage is mainly used for save personal data from the user once logged in, this work as a session storage as well, also allow us to save information dynamically and don’t be worry about the expire of the session only when a user logged out the information will be deleted it, also in this we handle some caching using this as a temporary or cached memory 
+Our local storage is mainly used for save personal data from the user once logged in, this work as a session storage as well, also allow us to save information dynamically and don’t be worry about the expire of the session only when a user logged out the information will be deleted it, also in this we handle some caching using this as a temporary or cached memory. Also for the info in te contact seller view we use the info that is in the local storage maked by the UserDefaults.
 ### e. Android multi-threading Strategy
 The multithreading strategy is the use of the Future type with async and await usually in the Model files, specifically in the DAO, Repository and Controller folders.
 ### e. iOS multi-threading Strategy
@@ -123,5 +123,5 @@ In multithreading we have mainly two threads to execute actions the main thread 
 ### f. Android Caching Strategy
 With the use of the dependency called Cache Manager, we save the form data locally in the cache  when there is no internet, and we save it in the device until the form data can uploaded to the backend, and after that the cache is removed.
 ### f. iOS Caching Strategy
-We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db
+We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db.
 ## g. Ethics Video
