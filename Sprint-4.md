@@ -6,35 +6,7 @@ The revenue model of our app is supported by several sources. First, we implemen
 - Value proposal:
 Our mobile application offers a multifaceted value proposition to both students and educational institutions. Firstly, we prioritize efficient resource sharing, streamlining the process of accessing and sharing academic materials, ultimately making it effortless for students to locate and utilize the resources crucial for their coursework. This not only saves them valuable time but also contributes to substantial cost savings as users can acquire these materials at a fraction of the cost of purchasing new ones, a particularly attractive feature for financially conscious students. Furthermore, our platform champions sustainability by promoting the reuse of academic materials, thereby reducing waste and aligning with the environmental efforts of educational institutions. Additionally, unlike the disorganized nature of social media groups and fragmented online resources, our application provides a well-organized and dependable platform dedicated to academic resource sharing, ensuring a trustworthy and efficient experience. It also fosters a sense of community, allowing users to connect with peers, educators, and institutions, enriching the overall educational experience. Lastly, for institutions and publishers, our platform offers the valuable opportunity to gain insights into student resource preferences and market trends, empowering them to make informed decisions and better cater to their target audience.
 
-
-## List of implemented functionalities and design detail that were implemented for this sprint.
-
-### a. iOS Features
-
-- **Authentication** : This feature allows users to securely log in to the marketplace app using their credentials, such as a username and password. ( Sprint 2 )
-- **Registration** :  Users can create a new account on the platform by providing their personal information.( Sprint 2 )
-- **List All products** : Users can browse and view a comprehensive list of all the products available for sale on the marketplace.( Sprint 2 )
-- **Show recommended products** : The app provides personalized recommendations based on a user's preferences and past activity, helping them discover products they might be interested in.( Sprint 2 )
-- **Show bargains** : This feature displays products with discounted prices, special offers, or deals to attract users looking for cost-effective options ( Sprint 2 )
-- **List of favorite products** :  Users can save and manage a list of their favorite products for quick access and future reference.( Sprint 3 )
-- **Filter products by name** : Users can search for specific products by entering keywords or filtering the products by name to quickly find what they are looking for. ( Sprint 2 )
-- **Refresh posts** : This function allows users to manually refresh the product listings or posts to see the most up-to-date content.( Sprint 3 )
-- **Add to favorites** :  Users can add products they like to their list of favorites for easy access and tracking.( Sprint 3 )
-- **Set post as sold or unsold** : Sellers can mark their listed products as sold when they are no longer available, or as unsold when they are still available for purchase.( Sprint 4 )
-- **Delete an own post** : Sellers can remove their own product listings from the marketplace when they are no longer interested in selling the item.( Sprint 3 )
-- **List of own posts** : Sellers can view a list of the products they have posted for sale on the platform.( Sprint 3 )
-- **Remove a post from favorites** :  Users can remove products from their list of favorites if they are no longer interested in them.( Sprint 3 )
-- **Create a post** : Sellers can create new product listings with details such as title, description, price, and images. ( Sprint 2 )
-- **Add photos from camera roll or take a new photo from camera** : When creating a post, users can upload images of the product from their device's camera roll or take new photos using the app's camera feature. ( Sprint 1 )
-- **Send an alert to all users with my location** : Users notify all users about its location in any emergency case.( Sprint 2 )
-- **Log out** :  sers can log out of their accounts to protect their privacy and account security.( Sprint 4 )
-- **Recognize Internet's connection of an user** :The app can detect and display the user's current internet connection status, indicating whether they are connected to the internet or offline.( Sprint 3 )
-- **Save posts locally** :  Users can save posts or product listings locally on their device for offline access or viewing when they have limited or no internet connectivity.( Sprint 3 )
-- **Contact seller**: Users can contact the person who is selling the product, they can call the seller. ( Sprint 4 )
-- **Products solds**: Users can see the products that they sold. ( Sprint 4 )
-- **Check code and list**: We check all the principal views to make micro-optimizations. This only affected at the end the performance.( Sprint 4 )
-
-##Justification:
+## Justification:
 - Authentication and Registration (Sprint 2): These features provide a secure and convenient way for users to access the platform. They create a sense of trust and reliability, which is crucial for an app that deals with academic materials and transactions.
 
 - List All Products (Sprint 2): Offering a comprehensive list of academic materials for sale ensures that students can easily find the resources they need. This aligns with the value of efficient resource sharing and cost savings.
@@ -76,6 +48,35 @@ Our mobile application offers a multifaceted value proposition to both students 
 - Products Sold (Sprint 4): Users can track their successful transactions, reinforcing the value of the platform in facilitating academic material exchanges.
 
 - Check Code and List (Sprint 4): Micro-optimizations improve app performance, contributing to a smoother and more reliable user experience.
+
+## List of implemented functionalities and design detail that were implemented for this sprint.
+
+### a. iOS Features
+
+- **Authentication** : This feature allows users to securely log in to the marketplace app using their credentials, such as a username and password. ( Sprint 2 )
+- **Registration** :  Users can create a new account on the platform by providing their personal information.( Sprint 2 )
+- **List All products** : Users can browse and view a comprehensive list of all the products available for sale on the marketplace.( Sprint 2 )
+- **Show recommended products** : The app provides personalized recommendations based on a user's preferences and past activity, helping them discover products they might be interested in.( Sprint 2 )
+- **Show bargains** : This feature displays products with discounted prices, special offers, or deals to attract users looking for cost-effective options ( Sprint 2 )
+- **List of favorite products** :  Users can save and manage a list of their favorite products for quick access and future reference.( Sprint 3 )
+- **Filter products by name** : Users can search for specific products by entering keywords or filtering the products by name to quickly find what they are looking for. ( Sprint 2 )
+- **Refresh posts** : This function allows users to manually refresh the product listings or posts to see the most up-to-date content.( Sprint 3 )
+- **Add to favorites** :  Users can add products they like to their list of favorites for easy access and tracking.( Sprint 3 )
+- **Set post as sold or unsold** : Sellers can mark their listed products as sold when they are no longer available, or as unsold when they are still available for purchase.( Sprint 4 )
+- **Delete an own post** : Sellers can remove their own product listings from the marketplace when they are no longer interested in selling the item.( Sprint 3 )
+- **List of own posts** : Sellers can view a list of the products they have posted for sale on the platform.( Sprint 3 )
+- **Remove a post from favorites** :  Users can remove products from their list of favorites if they are no longer interested in them.( Sprint 3 )
+- **Create a post** : Sellers can create new product listings with details such as title, description, price, and images. ( Sprint 2 )
+- **Add photos from camera roll or take a new photo from camera** : When creating a post, users can upload images of the product from their device's camera roll or take new photos using the app's camera feature. ( Sprint 1 )
+- **Send an alert to all users with my location** : Users notify all users about its location in any emergency case.( Sprint 2 )
+- **Log out** :  sers can log out of their accounts to protect their privacy and account security.( Sprint 4 )
+- **Recognize Internet's connection of an user** :The app can detect and display the user's current internet connection status, indicating whether they are connected to the internet or offline.( Sprint 3 )
+- **Save posts locally** :  Users can save posts or product listings locally on their device for offline access or viewing when they have limited or no internet connectivity.( Sprint 3 )
+- **Contact seller**: Users can contact the person who is selling the product, they can call the seller. ( Sprint 4 )
+- **Products solds**: Users can see the products that they sold. ( Sprint 4 )
+- **Check code and list**: We check all the principal views to make micro-optimizations. This only affected at the end the performance.( Sprint 4 )
+
+
 
 ## Data pipeline
 ![WhatsApp Image 2023-11-08 at 10 36 58 AM](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/53950971/4706f433-5daa-45e1-934b-8295270fcf93)
