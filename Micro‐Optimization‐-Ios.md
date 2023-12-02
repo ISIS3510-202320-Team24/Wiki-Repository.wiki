@@ -97,21 +97,36 @@ This optimization is important for maintaining efficient event handling and ensu
 
 - with this, we can check that reducing operations make fetch even more fast, and reduces the CPU consumption, in this case helps a little bit, but helps.		
 
-5. Reuse SwiftUI Views:
+5. Reuse Font Instance:
 *Before Optimization:
+<img width="553" alt="Screenshot 2023-12-01 at 7 40 27 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/0e7d39e4-38fb-42a5-a132-2da4a7dd6bb8">
+
+<img width="1396" alt="Screenshot 2023-12-01 at 7 40 56 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/cb15de8e-f291-45f7-aec0-6d12656ad28f">
 
 *Optimization:
 
-* Justification:
-Creating a new instance of ProductCardView for each item in the ForEach loop may introduce unnecessary overhead, especially if the content is static or changes infrequently. Reusing views can improve rendering efficiency and reduce memory usage.
+<img width="647" alt="Screenshot 2023-12-01 at 7 42 27 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/6afd55de-7f9e-4eec-86e4-859024afa2f5">
 
-This optimization is valuable in scenarios where the view content remains constant for multiple instances, leading to a more efficient use of system resources.
+* Justification:
+
+Reusing the same custom font instance across multiple Text views reduces memory overhead, promoting better memory efficiency.
+
+Enhances performance by avoiding unnecessary creation of font instances for each Text view.
+
+Improves code maintainability by centralizing font customization in one place, making it easier to manage and update.
 
 *After Optimization:
 
+<img width="1396" alt="Screenshot 2023-12-01 at 7 44 19 PM" src="https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69637082/1b2f4416-e72c-40c6-9187-7a9929499386">
 
+- in this case the CPU have a better performance, really low, but better.
 
 6. To keep in mind:
 
 * to test these micro-optimizations we used the same phone, with no other apps open interfering, and the measures were taken at the same second from the inizialization.
 * for these test, we also allow to go directly to main page, without logging, due most of these micro-optimizations techniques were involved in the main page.
+
+
+7. Conclusions
+
+In conclusion, micro-optimizations can be impactful in enhancing the performance of iOS applications, though the degree of improvement may vary. By meticulously scrutinizing and refining specific code segments, developers can achieve notable gains in efficiency. The effectiveness of micro-optimizations becomes particularly evident in scenarios where resource-intensive operations, such as repetitive array creations or redundant object instantiations, are prevalent. However, it is crucial to acknowledge that the impact of micro-optimizations might not always yield significant improvements. In certain cases, the enhancements may be subtle, emphasizing the importance of a balanced approach that prioritizes code readability, maintainability, and overall design considerations. Therefore, while micro-optimizations can undoubtedly contribute to a more responsive and resource-efficient application, developers should exercise discernment and consider the broader context of their optimizations in the pursuit of creating high-quality and performant iOS apps.
