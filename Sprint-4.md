@@ -201,7 +201,9 @@ In multithreading we have mainly two threads to execute actions the main thread 
 With the use of the dependency called Cache Manager, we save the form data locally in the cache  when there is no internet, and we save it in the device until the form data can uploaded to the backend, and after that the cache is removed.
 ### f. iOS Caching Strategy
 We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db.
-### g. [Micro-optimization Ios](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro%E2%80%90Optimization%E2%80%90-Ios)
+### g. [Micro-optimization iOS](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro%E2%80%90Optimization%E2%80%90-Ios)
+
+### g. [Micro-optimization Android](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro-optimization-Android)
 
 ### h. Ethics Video
 
