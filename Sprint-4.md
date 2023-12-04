@@ -97,7 +97,11 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 1. According to the help alerts sent by users, which are the most unsafe places to buy or sell goods? (Sprint 3)
 
-2. Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester? (Sprint 2)
+2. Based on a user’s academic information (degree, subject), what materials might they require in the upcoming semester? (Sprint 2)
+
+3. Based on the user's posts, which are the products that could be a bargain? (Sprint 4)
+
+4. Based on the user's posts, which are the products that could be expensive? (Sprint 4) 
 
 #### Type 3 - Features Analysis
 
@@ -107,13 +111,20 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 3. What are the most common features in competitor apps that our platform lacks? (Sprint 2)
 
+4. Over the past six months, which existing feature has seen a significant decrease in usage, and is this trend mirrored in our competitors' apps? (Sprint 4)
+
 ### Type 4 - Benefits from data
 
 1. Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships? (Sprint 2)
 
+2. Which are the sellers with the highest quantity of sales? (Sprint 4)
+
+
 #### Type 5 or * 
  
 1. What are the most and less favorite products of the users? (Sprint 3)
+
+2. Which are the most and less sold products of the sellers? (Sprint 4)
 
 ### b. iOS BQs
 
