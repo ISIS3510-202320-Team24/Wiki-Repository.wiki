@@ -87,17 +87,33 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ### b. Android BQs
 
+#### Type 1 - App's telemetry
+
+1. In which scenarios or under what conditions does the application's loading time increase to a point that it might cause user disruptions or crashes, across all devices? (Sprint 4)
+
+2. Which section of the app do users most frequently encounter crashes? (Sprint 4)
+
 #### Type 2 - Direct user experience improvement
 
-1. According to the help alerts sent by users, which are the most unsafe places to buy or sell goods?
+1. According to the help alerts sent by users, which are the most unsafe places to buy or sell goods? (Sprint 3)
+
+2. Based on a user’s academic information (degree, semester), what materials might they require in the upcoming semester? (Sprint 2)
 
 #### Type 3 - Features Analysis
 
-1. What is the predominant time interval during which users tend to create and post product listings most frequently?
+1. What is the predominant time interval during which users tend to create and post product listings most frequently? (Sprint 3)
+
+2. Which app feature has the lowest engagement among users? (Sprint 2)
+
+3. What are the most common features in competitor apps that our platform lacks? (Sprint 2)
+
+### Type 4 - Benefits from data
+
+1. Which courses or academic materials have the highest demand and can be targeted for affiliate marketing partnerships? (Sprint 2)
 
 #### Type 5 or * 
  
-1. What are the most and less favorite products of the users?
+1. What are the most and less favorite products of the users? (Sprint 3)
 
 ### b. iOS BQs
 
