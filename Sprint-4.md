@@ -158,6 +158,9 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 
 ### c. Android Eventual Connectivity strategies.
+
+The 1-8 are from sprint 3
+
 1. The login view will show an alert when clicking on the login button informing the user that he has no wifi or mobile data and will not be able to access the home view. This strategy avoids making calls to the backend when there is no internet.
 
 ![WhatsApp Image 2023-11-06 at 6 52 30 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/d97eee9e-46e3-4a01-a062-9e47ca5d528d)
@@ -192,6 +195,8 @@ Our mobile application offers a multifaceted value proposition to both students 
 
 ![WhatsApp Image 2023-11-06 at 7 07 05 PM (1)](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3a956063-7575-4cb3-947f-20c6845cf6e6)
 
+9. The report bugs uses a snackbar when there is a change in the connection, and will save data as cache when there is no connection, the seller view and the sold products view shows a message indicating that there is no internet in a similar way as shown in the previous images. (Sprint 4)
+
 ### c. iOS Eventual Connectivity strategies.
 A class called NetworkManager was created that is used to check if the Internet connection is available
 NetworkManager is a Singleton class, which means that there can only be one instance of this class in the entire application. It is achieved by declaring a static shared property and a private init() constructor to prevent multiple instances from being created.
@@ -209,15 +214,15 @@ https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69645925/3a0aa4
 In the isInternetAvailable() method, a sockaddr_in structure is created that is used to represent a network address in the Internet Protocol version 4 (IPv4) format.
 The function checks the flags that are obtained from SCNetworkReachabilityGetFlags. If the .reachable flag is present and the .connectionRequired flag is not present, an Internet connection is considered available.
 ### d. Android Local Storage Strategy
-The images of the products taken with the camera, are saved locally in the phone with the use of Image Gallery Saver and the requesting of storage permissions.
+The images of the products taken with the camera, are saved locally in the phone with the use of Image Gallery Saver and the requesting of storage permissions. In the sprint 4, also the images can be retrieved from the phone gallery.
 ### d. iOS Local Storage Strategy
 Our local storage is mainly used for save personal data from the user once logged in, this work as a session storage as well, also allow us to save information dynamically and don’t be worry about the expire of the session only when a user logged out the information will be deleted it, also in this we handle some caching using this as a temporary or cached memory. Also for the info in te contact seller view we use the info that is in the local storage maked by the UserDefaults.
 ### e. Android multi-threading Strategy
-The multithreading strategy is the use of the Future type with async and await usually in the Model files, specifically in the DAO, Repository and Controller folders.
+The multithreading strategy is the use of the Future type with async and await usually in the Model files, specifically in the DAO, Repository and Controller folders. This still applies in the sprint 4, in the new methods that help with the new features.
 ### e. iOS multi-threading Strategy
 In multithreading we have mainly two threads to execute actions the main thread which is the one running the app indeed fetches all in real time and excecute all the actions in real time, and we have other thread in background that one is responsible for create a lot of threads that executes actions like delete all favorites post, delete one favorite post, among others, those are threads that don’t affect the use of the app and allow us to don’t block by any chance the app, also we use the background for render images due some of them are large size and we don’t want to block the app to do that
 ### f. Android Caching Strategy
-With the use of the dependency called Cache Manager, we save the form data locally in the cache  when there is no internet, and we save it in the device until the form data can uploaded to the backend, and after that the cache is removed.
+With the use of the dependency called Cache Manager, we save the form data locally in the cache  when there is no internet, and we save it in the device until the form data can uploaded to the backend, and after that the cache is removed. This applies also to the report bugs view of the sprint 4.
 ### f. iOS Caching Strategy
 We use local storage as a cache using time presets, something like a database or redis that we setup the time to fetch the data from the db in this case, we save the posts in our local storage and every 2 minutes that list get updated with the latest info from the db, also in certain moments when someone deletes a post the info updates even though isn’t the time for that, also we provide caching in our backend support, caching usually save records and update it if the last time checked was more than 30 secs ago we check again in our db.
 ### g. [Micro-optimization iOS](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/wiki/Micro%E2%80%90Optimization%E2%80%90-Ios)
