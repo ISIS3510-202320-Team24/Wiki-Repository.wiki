@@ -19,5 +19,8 @@ The following code snippets are the solutions to the previous ones:
 
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/b0248c32-7a65-477a-82a4-b466a2430041)
 
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/1dfe5983-024c-4ac8-8ce6-554db928c5ce)
+
+
 
 
