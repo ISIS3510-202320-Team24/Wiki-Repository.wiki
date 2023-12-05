@@ -27,4 +27,28 @@ After the micro-optimization:
 
 Conclusion: There is a clear improvement in the performance of this view.
 
+2. Sign Up view
 
+* Before the micro-optimizations
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/9c8229ac-6d93-4b38-b57f-2a7e455c0987)
+
+* The following code snippets are reducing the performance:
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/a23c675b-535a-40b9-bcd8-b1d387d81896)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/ba958602-66ce-4fe6-8201-d1e4f94fdc54)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/b11f186e-1d66-474a-86b1-8f0ad1841fb0)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/3bb74464-65fc-4b0d-bee3-09b2b9c70707)
+
+The following code snippets are the solutions to the previous ones:
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/84711a67-2c51-42f7-a3b3-abcb517db17d)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/7095d9b1-667f-4260-ab35-24d31ce5d5d0)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/74d89992-e090-4772-a8f1-c60e48d2b496)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/f5312da4-fced-48a8-ae1b-805f59e6fbcd)
