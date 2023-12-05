@@ -21,6 +21,10 @@ The following code snippets are the solutions to the previous ones:
 
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/1dfe5983-024c-4ac8-8ce6-554db928c5ce)
 
+After the micro-optimization:
 
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/df1dbc2a-f56f-4db5-bba0-69d390312b4a)
+
+Conclusion: There is a clear improvement in the performance of this view.
 
 
