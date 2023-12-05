@@ -58,3 +58,9 @@ After the micro-optimization:
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/67a1aee5-ba3a-4542-bc9f-44f54a97657d)
 
 Conclusion: There is a clear improvement in the performance of this view.
+
+3. Profile view
+
+* Before the micro-optimization:
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/a0c9a6ae-29a6-467d-ba96-1957f6c02527)
