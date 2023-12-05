@@ -69,7 +69,7 @@ Our mobile application offers a multifaceted value proposition to both students 
 - **Create a post** : Sellers can create new product listings with details such as title, description, price, and images. ( Sprint 2 )
 - **Add photos from camera roll or take a new photo from camera** : When creating a post, users can upload images of the product from their device's camera roll or take new photos using the app's camera feature. ( Sprint 1 )
 - **Send an alert to all users with my location** : Users notify all users about its location in any emergency case.( Sprint 2 )
-- **Log out** :  sers can log out of their accounts to protect their privacy and account security.( Sprint 4 )
+- **Log out** :  Users can log out of their accounts to protect their privacy and account security.( Sprint 4 )
 - **Recognize Internet's connection of an user** :The app can detect and display the user's current internet connection status, indicating whether they are connected to the internet or offline.( Sprint 3 )
 - **Save posts locally** :  Users can save posts or product listings locally on their device for offline access or viewing when they have limited or no internet connectivity.( Sprint 3 )
 - **Contact seller**: Users can contact the person who is selling the product, they can call the seller. ( Sprint 4 )
@@ -84,6 +84,25 @@ Our mobile application offers a multifaceted value proposition to both students 
 ### a. Android Features
 
 
+- **Authentication** : This feature allows users to securely log in to the marketplace app using their credentials, such as a username and password. ( Sprint 2 )
+- **Registration** :  Users can create a new account on the platform by providing their personal information.( Sprint 2 )
+- **List All products** : Users can browse and view a comprehensive list of all the products available for sale on the marketplace.( Sprint 2 )
+- **Show recommended products** : The app provides personalized recommendations based on a user's preferences and past activity, helping them discover products they might be interested in.( Sprint 2 )
+- **Show bargains** : This feature displays products with discounted prices, special offers, or deals to attract users looking for cost-effective options ( Sprint 2 )
+- **List of favorite products** :  Users can save and manage a list of their favorite products for quick access and future reference.( Sprint 3 )
+- **Add to favorites** :  Users can add products they like to their list of favorites for easy access and tracking.( Sprint 3 )
+- **Set post as sold or unsold** : Sellers can mark their listed products as sold when they are no longer available, or as unsold when they are still available for purchase.( Sprint 4 )
+- **List of own posts** : Sellers can view a list of the products they have posted for sale on the platform.( Sprint 3 )
+- **Remove a post from favorites** :  Users can remove products from their list of favorites if they are no longer interested in them.( Sprint 3 )
+- **Create a post** : Sellers can create new product listings with details such as title, description, price, and images. ( Sprint 2 )
+- **Add photos from camera roll or take a new photo from camera** : When creating a post, users can upload images of the product from their device's camera roll or take new photos using the app's camera feature. ( Sprint 2 )
+- **Send an alert to all users with my location** : Users notify all users about its location in any emergency case.( Sprint 2 )
+- **Log out** :  Users can log out of their accounts to protect their privacy and account security.( Sprint 3 )
+- **Recognize Internet's connection of an user** :The app can detect and display the user's current internet connection status, indicating whether they are connected to the internet or offline.( Sprint 3 and 4 )
+- **Contact seller**: Users can contact the person who is selling the product, they can call the seller. ( Sprint 4 )
+- **Products solds**: Users can see the products that they sold. ( Sprint 4 )
+- **Report bugs**: Users can report the bugs they see in the app. ( Sprint 4 )
+- **Check code and list**: We check all the sign up, login and profile views to make micro-optimizations. This only affected at the end the performance of those views.( Sprint 4 )
 
 ### b. Android BQs
 
