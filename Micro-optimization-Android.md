@@ -43,7 +43,7 @@ Conclusion: There is a clear improvement in the performance of this view.
 
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/3bb74464-65fc-4b0d-bee3-09b2b9c70707)
 
-The following code snippets are the solutions to the previous ones:
+* The following code snippets are the solutions to the previous ones:
 
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/84711a67-2c51-42f7-a3b3-abcb517db17d)
 
@@ -52,3 +52,9 @@ The following code snippets are the solutions to the previous ones:
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/74d89992-e090-4772-a8f1-c60e48d2b496)
 
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/f5312da4-fced-48a8-ae1b-805f59e6fbcd)
+
+After the micro-optimization:
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/67a1aee5-ba3a-4542-bc9f-44f54a97657d)
+
+Conclusion: There is a clear improvement in the performance of this view.
