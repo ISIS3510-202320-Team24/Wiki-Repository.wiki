@@ -64,3 +64,13 @@ Conclusion: There is a clear improvement in the performance of this view.
 * Before the micro-optimization:
 
 ![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/a0c9a6ae-29a6-467d-ba96-1957f6c02527)
+
+* The following code snippets are reducing the performance:
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/49503903-a0b9-4a3f-ac49-24177e6493d0)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/e0131417-ae88-427f-9916-9ed95e1e4637)
+
+![imagen](https://github.com/ISIS3510-202320-Team24/Wiki-Repository/assets/69648390/2e47c125-9820-49cf-a49e-7135e3d19062)
+
+* The following code snippets are the solutions to the previous ones:
